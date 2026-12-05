@@ -4,44 +4,44 @@
 ========================================================================================
  1. MACRO MARKET & VOLATILITY REGIME GATE (QQQ + VIX DUAL FILTER)
 ========================================================================================
-[DataLoader] Attempting to fetch 'QQQ' from Yahoo Finance (2020-01-01 to 2026-12-03)...
-[DataLoader] Successfully fetched 1740 bars from Yahoo Finance.
+[DataLoader] Attempting to fetch 'QQQ' from Yahoo Finance (2020-01-01 to 2026-12-05)...
+[DataLoader] Successfully fetched 1741 bars from Yahoo Finance.
 [DataLoader] Cached data saved to data/data_qqq.rds
 [DataLoader] Loaded 1740 bars for QQQ [2020-01-02 to 2026-12-03]
-[DataLoader] Attempting to fetch 'SPY' from Yahoo Finance (2020-01-01 to 2026-12-03)...
-[DataLoader] Successfully fetched 1740 bars from Yahoo Finance.
+[DataLoader] Attempting to fetch 'SPY' from Yahoo Finance (2020-01-01 to 2026-12-05)...
+[DataLoader] Successfully fetched 1741 bars from Yahoo Finance.
 [DataLoader] Cached data saved to data/data_spy.rds
 [DataLoader] Loaded 1740 bars for SPY [2020-01-02 to 2026-12-03]
-[DataLoader] Attempting to fetch 'GLD' from Yahoo Finance (2020-01-01 to 2026-12-03)...
-[DataLoader] Successfully fetched 1740 bars from Yahoo Finance.
+[DataLoader] Attempting to fetch 'GLD' from Yahoo Finance (2020-01-01 to 2026-12-05)...
+[DataLoader] Successfully fetched 1741 bars from Yahoo Finance.
 [DataLoader] Cached data saved to data/data_gld.rds
 [DataLoader] Loaded 1740 bars for GLD [2020-01-02 to 2026-12-03]
-[DataLoader] Attempting to fetch 'FNGD' from Yahoo Finance (2020-01-01 to 2026-12-03)...
-[DataLoader] Successfully fetched 1740 bars from Yahoo Finance.
+[DataLoader] Attempting to fetch 'FNGD' from Yahoo Finance (2020-01-01 to 2026-12-05)...
+[DataLoader] Successfully fetched 1741 bars from Yahoo Finance.
 [DataLoader] Cached data saved to data/data_fngd.rds
 [DataLoader] Loaded 1740 bars for FNGD [2020-01-02 to 2026-12-03]
-[DataLoader] Attempting to fetch 'SQQQ' from Yahoo Finance (2020-01-01 to 2026-12-03)...
-[DataLoader] Successfully fetched 1740 bars from Yahoo Finance.
+[DataLoader] Attempting to fetch 'SQQQ' from Yahoo Finance (2020-01-01 to 2026-12-05)...
+[DataLoader] Successfully fetched 1741 bars from Yahoo Finance.
 [DataLoader] Cached data saved to data/data_sqqq.rds
 [DataLoader] Loaded 1740 bars for SQQQ [2020-01-02 to 2026-12-03]
-[DataLoader] Attempting to fetch 'SGOV' from Yahoo Finance (2020-01-01 to 2026-12-03)...
-[DataLoader] Successfully fetched 1637 bars from Yahoo Finance.
+[DataLoader] Attempting to fetch 'SGOV' from Yahoo Finance (2020-01-01 to 2026-12-05)...
+[DataLoader] Successfully fetched 1638 bars from Yahoo Finance.
 [DataLoader] Cached data saved to data/data_sgov.rds
 [DataLoader] Loaded 1637 bars for SGOV [2020-06-01 to 2026-12-03]
-[DataLoader] Attempting to fetch '^VIX' from Yahoo Finance (2020-01-01 to 2026-12-03)...
-[DataLoader] Successfully fetched 1806 bars from Yahoo Finance.
+[DataLoader] Attempting to fetch '^VIX' from Yahoo Finance (2020-01-01 to 2026-12-05)...
+[DataLoader] Successfully fetched 1807 bars from Yahoo Finance.
 [DataLoader] Cached data saved to data/data__vix.rds
-[DataLoader] Loaded 1743 bars for ^VIX [2020-01-02 to 2026-12-03]
+[DataLoader] Loaded 1744 bars for ^VIX [2020-01-02 to 2026-12-04]
  Estimating Two-Regime MS-GARCH Market Volatility on SPY...
 [MS-GARCH] Fitting 2-regime Markov-Switching GARCH (sGARCH/norm) via ML...
 [MS-GARCH] Regime 1 (LOW-VOL):  a0=0.000002, a1=0.1056, b1=0.8521 (pers=0.9577, unc_vol=10.1%)
 [MS-GARCH] Regime 2 (HIGH-VOL): a0=0.000072, a1=0.3600, b1=0.6340 (pers=0.9940, unc_vol=173.7%)
 [MS-GARCH] Transition Matrix: P(1->1)=0.9034, P(2->1)=0.8146 | Steady-State Low/High: 89.4% / 10.6%
- [Macro Gate Status] DEFENSIVE (Risk-Off) | Volatility Regime: NORMAL (Low Volatility) | MS-GARCH Market Regime: LOW VOL (91.3% Prob)
-   QQQ Close: $671.45 | 50D lmMA Fit: $639.73 | Slope: -2.461 (Bearish)
-   GLD Gold Close: $343.96 | 50D lmMA Fit: $335.58 | Slope: -1.191 (BEARISH (Downtrend))
-   SPY Benchmark Close: $738.54 | MS-GARCH Ann Vol: 23.9% | P(High Vol Regime): 8.7%
-   CBOE VIX:  18.85   | Volatility Regime: NORMAL (Low Volatility)
+ [Macro Gate Status] DEFENSIVE (Risk-Off) | Volatility Regime: ELEVATED (Caution) | MS-GARCH Market Regime: LOW VOL (91.3% Prob)
+   QQQ Close: $672.16 | 50D lmMA Fit: $639.78 | Slope: -2.459 (Bearish)
+   GLD Gold Close: $342.82 | 50D lmMA Fit: $335.49 | Slope: -1.194 (BEARISH (Downtrend))
+   SPY Benchmark Close: $739.18 | MS-GARCH Ann Vol: 23.9% | P(High Vol Regime): 8.7%
+   CBOE VIX:  21.67   | Volatility Regime: ELEVATED (Caution)
    Market Intraday Breadth (10D): +0.000 | Conviction Sizing Multiplier: 1.00x (Neutral Breadth)
    -> Dynamic Policy: Max Positions = 2 | Safe f = 0.30 | Min P(Up) >= 65.0% (Asymmetric Hybrid Gate: 60.0% for RS > +5%)
 
@@ -49,283 +49,286 @@
  2. SCANNING WATCHLIST (25 ASSETS) WITH WALK-FORWARD RETRAINING
 ========================================================================================
 [Scanning SNDK] Fetching data, checking earnings & updating rolling model...
-[DataLoader] Attempting to fetch 'SMH' from Yahoo Finance (2020-01-01 to 2026-12-03)...
-[DataLoader] Successfully fetched 1740 bars from Yahoo Finance.
+[DataLoader] Attempting to fetch 'SMH' from Yahoo Finance (2020-01-01 to 2026-12-05)...
+[DataLoader] Successfully fetched 1741 bars from Yahoo Finance.
 [DataLoader] Cached data saved to data/data_smh.rds
 [DataLoader] Loaded 1740 bars for SMH [2020-01-02 to 2026-12-03]
-[DataLoader] Loaded 453 bars for SNDK [2025-02-13 to 2026-12-02]
+[DataLoader] Attempting to fetch 'SNDK' from Yahoo Finance (2020-01-01 to 2026-12-05)...
+[DataLoader] Successfully fetched 455 bars from Yahoo Finance.
+[DataLoader] Cached data saved to data/data_sndk.rds
+[DataLoader] Loaded 454 bars for SNDK [2025-02-13 to 2026-12-03]
 [Pipeline] Engineering features with fast_n=20, slow_n=50, look_ahead=7...
 [MS-GARCH] Fitting 2-regime Markov-Switching GARCH (sGARCH/norm) via ML...
-[MS-GARCH] Regime 1 (LOW-VOL):  a0=0.000002, a1=0.0026, b1=0.9931 (pers=0.9957, unc_vol=34.4%)
-[MS-GARCH] Regime 2 (HIGH-VOL): a0=0.002681, a1=0.0000, b1=0.6009 (pers=0.6009, unc_vol=130.1%)
-[MS-GARCH] Transition Matrix: P(1->1)=0.9511, P(2->1)=0.0316 | Steady-State Low/High: 39.2% / 60.8%
-[Pipeline] Complete. Result: 397 valid observation rows across 27 features.
+[MS-GARCH] Regime 1 (LOW-VOL):  a0=0.000002, a1=0.0025, b1=0.9932 (pers=0.9958, unc_vol=34.4%)
+[MS-GARCH] Regime 2 (HIGH-VOL): a0=0.002852, a1=0.0000, b1=0.5750 (pers=0.5751, unc_vol=130.1%)
+[MS-GARCH] Transition Matrix: P(1->1)=0.9527, P(2->1)=0.0295 | Steady-State Low/High: 38.4% / 61.6%
+[Pipeline] Complete. Result: 398 valid observation rows across 27 features.
 [Scanning NVDA] Fetching data, checking earnings & updating rolling model...
-[DataLoader] Attempting to fetch 'NVDA' from Yahoo Finance (2020-01-01 to 2026-12-03)...
-[DataLoader] Successfully fetched 1740 bars from Yahoo Finance.
+[DataLoader] Attempting to fetch 'NVDA' from Yahoo Finance (2020-01-01 to 2026-12-05)...
+[DataLoader] Successfully fetched 1741 bars from Yahoo Finance.
 [DataLoader] Cached data saved to data/data_nvda.rds
 [DataLoader] Loaded 1740 bars for NVDA [2020-01-02 to 2026-12-03]
 [Pipeline] Engineering features with fast_n=20, slow_n=50, look_ahead=7...
 [MS-GARCH] Fitting 2-regime Markov-Switching GARCH (sGARCH/norm) via ML...
-[MS-GARCH] Regime 1 (LOW-VOL):  a0=0.000482, a1=0.0358, b1=0.0080 (pers=0.0437, unc_vol=35.6%)
-[MS-GARCH] Regime 2 (HIGH-VOL): a0=0.001816, a1=0.1195, b1=0.0124 (pers=0.1319, unc_vol=72.6%)
-[MS-GARCH] Transition Matrix: P(1->1)=0.9855, P(2->1)=0.0242 | Steady-State Low/High: 62.6% / 37.4%
+[MS-GARCH] Regime 1 (LOW-VOL):  a0=0.000482, a1=0.0357, b1=0.0080 (pers=0.0437, unc_vol=35.6%)
+[MS-GARCH] Regime 2 (HIGH-VOL): a0=0.001816, a1=0.1195, b1=0.0125 (pers=0.1320, unc_vol=72.6%)
+[MS-GARCH] Transition Matrix: P(1->1)=0.9855, P(2->1)=0.0243 | Steady-State Low/High: 62.6% / 37.4%
 [Pipeline] Complete. Result: 1684 valid observation rows across 27 features.
 [Scanning AAPL] Fetching data, checking earnings & updating rolling model...
-[DataLoader] Attempting to fetch 'AAPL' from Yahoo Finance (2020-01-01 to 2026-12-03)...
-[DataLoader] Successfully fetched 1740 bars from Yahoo Finance.
+[DataLoader] Attempting to fetch 'AAPL' from Yahoo Finance (2020-01-01 to 2026-12-05)...
+[DataLoader] Successfully fetched 1741 bars from Yahoo Finance.
 [DataLoader] Cached data saved to data/data_aapl.rds
 [DataLoader] Loaded 1740 bars for AAPL [2020-01-02 to 2026-12-03]
 [Pipeline] Engineering features with fast_n=20, slow_n=50, look_ahead=7...
 [MS-GARCH] Fitting 2-regime Markov-Switching GARCH (sGARCH/norm) via ML...
-[MS-GARCH] Regime 1 (LOW-VOL):  a0=0.000004, a1=0.0407, b1=0.9115 (pers=0.9522, unc_vol=14.0%)
-[MS-GARCH] Regime 2 (HIGH-VOL): a0=0.000143, a1=0.2405, b1=0.7342 (pers=0.9747, unc_vol=119.2%)
-[MS-GARCH] Transition Matrix: P(1->1)=0.8283, P(2->1)=0.6537 | Steady-State Low/High: 79.2% / 20.8%
+[MS-GARCH] Regime 1 (LOW-VOL):  a0=0.000004, a1=0.0407, b1=0.9114 (pers=0.9521, unc_vol=13.9%)
+[MS-GARCH] Regime 2 (HIGH-VOL): a0=0.000142, a1=0.2402, b1=0.7345 (pers=0.9747, unc_vol=119.0%)
+[MS-GARCH] Transition Matrix: P(1->1)=0.8280, P(2->1)=0.6535 | Steady-State Low/High: 79.2% / 20.8%
 [Pipeline] Complete. Result: 1684 valid observation rows across 27 features.
 [Scanning AMD] Fetching data, checking earnings & updating rolling model...
-[DataLoader] Attempting to fetch 'AMD' from Yahoo Finance (2020-01-01 to 2026-12-03)...
-[DataLoader] Successfully fetched 1740 bars from Yahoo Finance.
+[DataLoader] Attempting to fetch 'AMD' from Yahoo Finance (2020-01-01 to 2026-12-05)...
+[DataLoader] Successfully fetched 1741 bars from Yahoo Finance.
 [DataLoader] Cached data saved to data/data_amd.rds
 [DataLoader] Loaded 1740 bars for AMD [2020-01-02 to 2026-12-03]
 [Pipeline] Engineering features with fast_n=20, slow_n=50, look_ahead=7...
 [MS-GARCH] Fitting 2-regime Markov-Switching GARCH (sGARCH/norm) via ML...
-[MS-GARCH] Regime 1 (LOW-VOL):  a0=0.000011, a1=0.0430, b1=0.9126 (pers=0.9557, unc_vol=24.9%)
-[MS-GARCH] Regime 2 (HIGH-VOL): a0=0.000880, a1=0.3868, b1=0.5828 (pers=0.9696, unc_vol=270.1%)
-[MS-GARCH] Transition Matrix: P(1->1)=0.7330, P(2->1)=0.9512 | Steady-State Low/High: 78.1% / 21.9%
+[MS-GARCH] Regime 1 (LOW-VOL):  a0=0.000011, a1=0.0432, b1=0.9123 (pers=0.9555, unc_vol=25.0%)
+[MS-GARCH] Regime 2 (HIGH-VOL): a0=0.000880, a1=0.3860, b1=0.5837 (pers=0.9696, unc_vol=270.3%)
+[MS-GARCH] Transition Matrix: P(1->1)=0.7336, P(2->1)=0.9517 | Steady-State Low/High: 78.1% / 21.9%
 [Pipeline] Complete. Result: 1684 valid observation rows across 27 features.
 [Scanning MSFT] Fetching data, checking earnings & updating rolling model...
-[DataLoader] Attempting to fetch 'MSFT' from Yahoo Finance (2020-01-01 to 2026-12-03)...
-[DataLoader] Successfully fetched 1740 bars from Yahoo Finance.
+[DataLoader] Attempting to fetch 'MSFT' from Yahoo Finance (2020-01-01 to 2026-12-05)...
+[DataLoader] Successfully fetched 1741 bars from Yahoo Finance.
 [DataLoader] Cached data saved to data/data_msft.rds
 [DataLoader] Loaded 1740 bars for MSFT [2020-01-02 to 2026-12-03]
 [Pipeline] Engineering features with fast_n=20, slow_n=50, look_ahead=7...
 [MS-GARCH] Fitting 2-regime Markov-Switching GARCH (sGARCH/norm) via ML...
-[MS-GARCH] Regime 1 (LOW-VOL):  a0=0.000011, a1=0.0654, b1=0.8598 (pers=0.9252, unc_vol=19.0%)
+[MS-GARCH] Regime 1 (LOW-VOL):  a0=0.000011, a1=0.0654, b1=0.8600 (pers=0.9253, unc_vol=19.0%)
 [MS-GARCH] Regime 2 (HIGH-VOL): a0=0.000241, a1=0.2142, b1=0.7700 (pers=0.9842, unc_vol=195.9%)
-[MS-GARCH] Transition Matrix: P(1->1)=0.9291, P(2->1)=0.7229 | Steady-State Low/High: 91.1% / 8.9%
+[MS-GARCH] Transition Matrix: P(1->1)=0.9292, P(2->1)=0.7230 | Steady-State Low/High: 91.1% / 8.9%
 [Pipeline] Complete. Result: 1684 valid observation rows across 27 features.
 [Scanning TSLA] Fetching data, checking earnings & updating rolling model...
-[DataLoader] Attempting to fetch 'TSLA' from Yahoo Finance (2020-01-01 to 2026-12-03)...
-[DataLoader] Successfully fetched 1740 bars from Yahoo Finance.
+[DataLoader] Attempting to fetch 'TSLA' from Yahoo Finance (2020-01-01 to 2026-12-05)...
+[DataLoader] Successfully fetched 1741 bars from Yahoo Finance.
 [DataLoader] Cached data saved to data/data_tsla.rds
 [DataLoader] Loaded 1740 bars for TSLA [2020-01-02 to 2026-12-03]
 [Pipeline] Engineering features with fast_n=20, slow_n=50, look_ahead=7...
 [MS-GARCH] Fitting 2-regime Markov-Switching GARCH (sGARCH/norm) via ML...
 [MS-GARCH] Regime 1 (LOW-VOL):  a0=0.000013, a1=0.0263, b1=0.9459 (pers=0.9722, unc_vol=34.0%)
 [MS-GARCH] Regime 2 (HIGH-VOL): a0=0.000055, a1=0.0161, b1=0.9815 (pers=0.9976, unc_vol=240.2%)
-[MS-GARCH] Transition Matrix: P(1->1)=0.8666, P(2->1)=0.7563 | Steady-State Low/High: 85.0% / 15.0%
+[MS-GARCH] Transition Matrix: P(1->1)=0.8665, P(2->1)=0.7563 | Steady-State Low/High: 85.0% / 15.0%
 [Pipeline] Complete. Result: 1684 valid observation rows across 27 features.
 [Scanning META] Fetching data, checking earnings & updating rolling model...
-[DataLoader] Attempting to fetch 'META' from Yahoo Finance (2020-01-01 to 2026-12-03)...
-[DataLoader] Successfully fetched 1740 bars from Yahoo Finance.
+[DataLoader] Attempting to fetch 'META' from Yahoo Finance (2020-01-01 to 2026-12-05)...
+[DataLoader] Successfully fetched 1741 bars from Yahoo Finance.
 [DataLoader] Cached data saved to data/data_meta.rds
 [DataLoader] Loaded 1740 bars for META [2020-01-02 to 2026-12-03]
 [Pipeline] Engineering features with fast_n=20, slow_n=50, look_ahead=7...
 [MS-GARCH] Fitting 2-regime Markov-Switching GARCH (sGARCH/norm) via ML...
-[MS-GARCH] Regime 1 (LOW-VOL):  a0=0.000013, a1=0.0254, b1=0.9273 (pers=0.9528, unc_vol=26.4%)
-[MS-GARCH] Regime 2 (HIGH-VOL): a0=0.006135, a1=0.8058, b1=0.0050 (pers=0.8108, unc_vol=285.9%)
-[MS-GARCH] Transition Matrix: P(1->1)=0.9541, P(2->1)=0.8475 | Steady-State Low/High: 94.9% / 5.1%
+[MS-GARCH] Regime 1 (LOW-VOL):  a0=0.000013, a1=0.0254, b1=0.9276 (pers=0.9529, unc_vol=26.4%)
+[MS-GARCH] Regime 2 (HIGH-VOL): a0=0.006158, a1=0.7421, b1=0.0078 (pers=0.7499, unc_vol=249.1%)
+[MS-GARCH] Transition Matrix: P(1->1)=0.9543, P(2->1)=0.8435 | Steady-State Low/High: 94.9% / 5.1%
 [Pipeline] Complete. Result: 1684 valid observation rows across 27 features.
 [Scanning IONQ] Fetching data, checking earnings & updating rolling model...
-[DataLoader] Attempting to fetch 'XLK' from Yahoo Finance (2020-01-01 to 2026-12-03)...
-[DataLoader] Successfully fetched 1740 bars from Yahoo Finance.
+[DataLoader] Attempting to fetch 'XLK' from Yahoo Finance (2020-01-01 to 2026-12-05)...
+[DataLoader] Successfully fetched 1741 bars from Yahoo Finance.
 [DataLoader] Cached data saved to data/data_xlk.rds
 [DataLoader] Loaded 1740 bars for XLK [2020-01-02 to 2026-12-03]
-[DataLoader] Attempting to fetch 'IONQ' from Yahoo Finance (2020-01-01 to 2026-12-03)...
-[DataLoader] Successfully fetched 1487 bars from Yahoo Finance.
+[DataLoader] Attempting to fetch 'IONQ' from Yahoo Finance (2020-01-01 to 2026-12-05)...
+[DataLoader] Successfully fetched 1488 bars from Yahoo Finance.
 [DataLoader] Cached data saved to data/data_ionq.rds
 [DataLoader] Loaded 1487 bars for IONQ [2021-01-04 to 2026-12-03]
 [Pipeline] Engineering features with fast_n=20, slow_n=50, look_ahead=7...
 [MS-GARCH] Fitting 2-regime Markov-Switching GARCH (sGARCH/norm) via ML...
-[MS-GARCH] Regime 1 (LOW-VOL):  a0=0.000000, a1=0.1036, b1=0.8823 (pers=0.9859, unc_vol=8.6%)
-[MS-GARCH] Regime 2 (HIGH-VOL): a0=0.000506, a1=0.0246, b1=0.9567 (pers=0.9813, unc_vol=261.2%)
-[MS-GARCH] Transition Matrix: P(1->1)=0.9495, P(2->1)=0.5732 | Steady-State Low/High: 91.9% / 8.1%
+[MS-GARCH] Regime 1 (LOW-VOL):  a0=0.000000, a1=0.1038, b1=0.8823 (pers=0.9860, unc_vol=8.7%)
+[MS-GARCH] Regime 2 (HIGH-VOL): a0=0.000509, a1=0.0246, b1=0.9566 (pers=0.9812, unc_vol=261.2%)
+[MS-GARCH] Transition Matrix: P(1->1)=0.9498, P(2->1)=0.5730 | Steady-State Low/High: 91.9% / 8.1%
 [Pipeline] Complete. Result: 1431 valid observation rows across 27 features.
 [Scanning MU] Fetching data, checking earnings & updating rolling model...
-[DataLoader] Attempting to fetch 'MU' from Yahoo Finance (2020-01-01 to 2026-12-03)...
-[DataLoader] Successfully fetched 1740 bars from Yahoo Finance.
+[DataLoader] Attempting to fetch 'MU' from Yahoo Finance (2020-01-01 to 2026-12-05)...
+[DataLoader] Successfully fetched 1741 bars from Yahoo Finance.
 [DataLoader] Cached data saved to data/data_mu.rds
 [DataLoader] Loaded 1740 bars for MU [2020-01-02 to 2026-12-03]
 [Pipeline] Engineering features with fast_n=20, slow_n=50, look_ahead=7...
 [MS-GARCH] Fitting 2-regime Markov-Switching GARCH (sGARCH/norm) via ML...
-[MS-GARCH] Regime 1 (LOW-VOL):  a0=0.000006, a1=0.0364, b1=0.9451 (pers=0.9815, unc_vol=28.2%)
-[MS-GARCH] Regime 2 (HIGH-VOL): a0=0.000342, a1=0.1710, b1=0.8150 (pers=0.9861, unc_vol=248.6%)
-[MS-GARCH] Transition Matrix: P(1->1)=0.9052, P(2->1)=0.6108 | Steady-State Low/High: 86.6% / 13.4%
+[MS-GARCH] Regime 1 (LOW-VOL):  a0=0.000006, a1=0.0365, b1=0.9450 (pers=0.9815, unc_vol=28.2%)
+[MS-GARCH] Regime 2 (HIGH-VOL): a0=0.000343, a1=0.1712, b1=0.8148 (pers=0.9860, unc_vol=248.7%)
+[MS-GARCH] Transition Matrix: P(1->1)=0.9053, P(2->1)=0.6117 | Steady-State Low/High: 86.6% / 13.4%
 [Pipeline] Complete. Result: 1684 valid observation rows across 27 features.
 [Scanning SMH] Fetching data, checking earnings & updating rolling model...
 [Pipeline] Engineering features with fast_n=20, slow_n=50, look_ahead=7...
 [MS-GARCH] Fitting 2-regime Markov-Switching GARCH (sGARCH/norm) via ML...
-[MS-GARCH] Regime 1 (LOW-VOL):  a0=0.000011, a1=0.0425, b1=0.9224 (pers=0.9649, unc_vol=28.1%)
-[MS-GARCH] Regime 2 (HIGH-VOL): a0=0.000197, a1=0.1324, b1=0.8560 (pers=0.9885, unc_vol=207.4%)
-[MS-GARCH] Transition Matrix: P(1->1)=0.9814, P(2->1)=0.2295 | Steady-State Low/High: 92.5% / 7.5%
+[MS-GARCH] Regime 1 (LOW-VOL):  a0=0.000011, a1=0.0426, b1=0.9223 (pers=0.9649, unc_vol=28.1%)
+[MS-GARCH] Regime 2 (HIGH-VOL): a0=0.000198, a1=0.1328, b1=0.8557 (pers=0.9885, unc_vol=208.5%)
+[MS-GARCH] Transition Matrix: P(1->1)=0.9814, P(2->1)=0.2308 | Steady-State Low/High: 92.5% / 7.5%
 [Pipeline] Complete. Result: 1684 valid observation rows across 27 features.
 [Scanning LITE] Fetching data, checking earnings & updating rolling model...
-[DataLoader] Attempting to fetch 'LITE' from Yahoo Finance (2020-01-01 to 2026-12-03)...
-[DataLoader] Successfully fetched 1740 bars from Yahoo Finance.
+[DataLoader] Attempting to fetch 'LITE' from Yahoo Finance (2020-01-01 to 2026-12-05)...
+[DataLoader] Successfully fetched 1741 bars from Yahoo Finance.
 [DataLoader] Cached data saved to data/data_lite.rds
 [DataLoader] Loaded 1740 bars for LITE [2020-01-02 to 2026-12-03]
 [Pipeline] Engineering features with fast_n=20, slow_n=50, look_ahead=7...
 [MS-GARCH] Fitting 2-regime Markov-Switching GARCH (sGARCH/norm) via ML...
 [MS-GARCH] Regime 1 (LOW-VOL):  a0=0.000007, a1=0.0559, b1=0.9180 (pers=0.9739, unc_vol=26.8%)
-[MS-GARCH] Regime 2 (HIGH-VOL): a0=0.006875, a1=0.9951, b1=0.0048 (pers=0.9999, unc_vol=13162.6%)
-[MS-GARCH] Transition Matrix: P(1->1)=0.9398, P(2->1)=0.9998 | Steady-State Low/High: 94.3% / 5.7%
+[MS-GARCH] Regime 2 (HIGH-VOL): a0=0.006845, a1=0.9925, b1=0.0073 (pers=0.9998, unc_vol=13134.1%)
+[MS-GARCH] Transition Matrix: P(1->1)=0.9399, P(2->1)=0.9998 | Steady-State Low/High: 94.3% / 5.7%
 [Pipeline] Complete. Result: 1684 valid observation rows across 27 features.
 [Scanning QLD] Fetching data, checking earnings & updating rolling model...
-[DataLoader] Attempting to fetch 'QLD' from Yahoo Finance (2020-01-01 to 2026-12-03)...
-[DataLoader] Successfully fetched 1740 bars from Yahoo Finance.
+[DataLoader] Attempting to fetch 'QLD' from Yahoo Finance (2020-01-01 to 2026-12-05)...
+[DataLoader] Successfully fetched 1741 bars from Yahoo Finance.
 [DataLoader] Cached data saved to data/data_qld.rds
 [DataLoader] Loaded 1740 bars for QLD [2020-01-02 to 2026-12-03]
 [Pipeline] Engineering features with fast_n=20, slow_n=50, look_ahead=7...
 [MS-GARCH] Fitting 2-regime Markov-Switching GARCH (sGARCH/norm) via ML...
-[MS-GARCH] Regime 1 (LOW-VOL):  a0=0.000019, a1=0.0743, b1=0.8855 (pers=0.9598, unc_vol=34.2%)
-[MS-GARCH] Regime 2 (HIGH-VOL): a0=0.000375, a1=0.1739, b1=0.8186 (pers=0.9925, unc_vol=355.2%)
-[MS-GARCH] Transition Matrix: P(1->1)=0.9808, P(2->1)=0.2559 | Steady-State Low/High: 93.0% / 7.0%
+[MS-GARCH] Regime 1 (LOW-VOL):  a0=0.000017, a1=0.0572, b1=0.8955 (pers=0.9527, unc_vol=30.3%)
+[MS-GARCH] Regime 2 (HIGH-VOL): a0=0.000042, a1=0.0505, b1=0.9488 (pers=0.9993, unc_vol=1028.2%)
+[MS-GARCH] Transition Matrix: P(1->1)=0.9719, P(2->1)=0.1080 | Steady-State Low/High: 79.4% / 20.6%
 [Pipeline] Complete. Result: 1684 valid observation rows across 27 features.
 [Scanning SOXL] Fetching data, checking earnings & updating rolling model...
-[DataLoader] Attempting to fetch 'SOXL' from Yahoo Finance (2020-01-01 to 2026-12-03)...
-[DataLoader] Successfully fetched 1740 bars from Yahoo Finance.
+[DataLoader] Attempting to fetch 'SOXL' from Yahoo Finance (2020-01-01 to 2026-12-05)...
+[DataLoader] Successfully fetched 1741 bars from Yahoo Finance.
 [DataLoader] Cached data saved to data/data_soxl.rds
 [DataLoader] Loaded 1740 bars for SOXL [2020-01-02 to 2026-12-03]
 [Pipeline] Engineering features with fast_n=20, slow_n=50, look_ahead=7...
 [MS-GARCH] Fitting 2-regime Markov-Switching GARCH (sGARCH/norm) via ML...
-[MS-GARCH] Regime 1 (LOW-VOL):  a0=0.000084, a1=0.0422, b1=0.9260 (pers=0.9682, unc_vol=81.7%)
-[MS-GARCH] Regime 2 (HIGH-VOL): a0=0.001192, a1=0.1054, b1=0.8848 (pers=0.9902, unc_vol=553.3%)
-[MS-GARCH] Transition Matrix: P(1->1)=0.9806, P(2->1)=0.1674 | Steady-State Low/High: 89.6% / 10.4%
+[MS-GARCH] Regime 1 (LOW-VOL):  a0=0.000084, a1=0.0423, b1=0.9259 (pers=0.9682, unc_vol=81.8%)
+[MS-GARCH] Regime 2 (HIGH-VOL): a0=0.001195, a1=0.1054, b1=0.8847 (pers=0.9902, unc_vol=553.6%)
+[MS-GARCH] Transition Matrix: P(1->1)=0.9806, P(2->1)=0.1673 | Steady-State Low/High: 89.6% / 10.4%
 [Pipeline] Complete. Result: 1684 valid observation rows across 27 features.
 [Scanning STX] Fetching data, checking earnings & updating rolling model...
-[DataLoader] Attempting to fetch 'STX' from Yahoo Finance (2020-01-01 to 2026-12-03)...
-[DataLoader] Successfully fetched 1740 bars from Yahoo Finance.
+[DataLoader] Attempting to fetch 'STX' from Yahoo Finance (2020-01-01 to 2026-12-05)...
+[DataLoader] Successfully fetched 1741 bars from Yahoo Finance.
 [DataLoader] Cached data saved to data/data_stx.rds
 [DataLoader] Loaded 1740 bars for STX [2020-01-02 to 2026-12-03]
 [Pipeline] Engineering features with fast_n=20, slow_n=50, look_ahead=7...
 [MS-GARCH] Fitting 2-regime Markov-Switching GARCH (sGARCH/norm) via ML...
 [MS-GARCH] Regime 1 (LOW-VOL):  a0=0.000007, a1=0.0449, b1=0.9245 (pers=0.9693, unc_vol=23.7%)
-[MS-GARCH] Regime 2 (HIGH-VOL): a0=0.002343, a1=0.8569, b1=0.1352 (pers=0.9921, unc_vol=861.9%)
-[MS-GARCH] Transition Matrix: P(1->1)=0.9060, P(2->1)=0.9164 | Steady-State Low/High: 90.7% / 9.3%
+[MS-GARCH] Regime 2 (HIGH-VOL): a0=0.002345, a1=0.8577, b1=0.1344 (pers=0.9921, unc_vol=864.0%)
+[MS-GARCH] Transition Matrix: P(1->1)=0.9060, P(2->1)=0.9165 | Steady-State Low/High: 90.7% / 9.3%
 [Pipeline] Complete. Result: 1684 valid observation rows across 27 features.
 [Scanning WDC] Fetching data, checking earnings & updating rolling model...
-[DataLoader] Attempting to fetch 'WDC' from Yahoo Finance (2020-01-01 to 2026-12-03)...
-[DataLoader] Successfully fetched 1740 bars from Yahoo Finance.
+[DataLoader] Attempting to fetch 'WDC' from Yahoo Finance (2020-01-01 to 2026-12-05)...
+[DataLoader] Successfully fetched 1741 bars from Yahoo Finance.
 [DataLoader] Cached data saved to data/data_wdc.rds
 [DataLoader] Loaded 1740 bars for WDC [2020-01-02 to 2026-12-03]
 [Pipeline] Engineering features with fast_n=20, slow_n=50, look_ahead=7...
 [MS-GARCH] Fitting 2-regime Markov-Switching GARCH (sGARCH/norm) via ML...
 [MS-GARCH] Regime 1 (LOW-VOL):  a0=0.000011, a1=0.0549, b1=0.9046 (pers=0.9595, unc_vol=26.6%)
-[MS-GARCH] Regime 2 (HIGH-VOL): a0=0.001495, a1=0.5156, b1=0.4423 (pers=0.9579, unc_vol=299.2%)
+[MS-GARCH] Regime 2 (HIGH-VOL): a0=0.001495, a1=0.5156, b1=0.4423 (pers=0.9579, unc_vol=299.1%)
 [MS-GARCH] Transition Matrix: P(1->1)=0.8504, P(2->1)=0.9999 | Steady-State Low/High: 87.0% / 13.0%
 [Pipeline] Complete. Result: 1684 valid observation rows across 27 features.
 [Scanning AVGO] Fetching data, checking earnings & updating rolling model...
-[DataLoader] Attempting to fetch 'AVGO' from Yahoo Finance (2020-01-01 to 2026-12-03)...
-[DataLoader] Successfully fetched 1740 bars from Yahoo Finance.
+[DataLoader] Attempting to fetch 'AVGO' from Yahoo Finance (2020-01-01 to 2026-12-05)...
+[DataLoader] Successfully fetched 1741 bars from Yahoo Finance.
 [DataLoader] Cached data saved to data/data_avgo.rds
 [DataLoader] Loaded 1740 bars for AVGO [2020-01-02 to 2026-12-03]
 [Pipeline] Engineering features with fast_n=20, slow_n=50, look_ahead=7...
 [MS-GARCH] Fitting 2-regime Markov-Switching GARCH (sGARCH/norm) via ML...
 [MS-GARCH] Regime 1 (LOW-VOL):  a0=0.000011, a1=0.0236, b1=0.9384 (pers=0.9620, unc_vol=27.0%)
-[MS-GARCH] Regime 2 (HIGH-VOL): a0=0.000058, a1=0.0222, b1=0.9754 (pers=0.9976, unc_vol=246.0%)
-[MS-GARCH] Transition Matrix: P(1->1)=0.9711, P(2->1)=0.2540 | Steady-State Low/High: 89.8% / 10.2%
+[MS-GARCH] Regime 2 (HIGH-VOL): a0=0.000058, a1=0.0222, b1=0.9754 (pers=0.9976, unc_vol=246.1%)
+[MS-GARCH] Transition Matrix: P(1->1)=0.9711, P(2->1)=0.2541 | Steady-State Low/High: 89.8% / 10.2%
 [Pipeline] Complete. Result: 1684 valid observation rows across 27 features.
 [Scanning PLTR] Fetching data, checking earnings & updating rolling model...
-[DataLoader] Attempting to fetch 'PLTR' from Yahoo Finance (2020-01-01 to 2026-12-03)...
-[DataLoader] Successfully fetched 1552 bars from Yahoo Finance.
+[DataLoader] Attempting to fetch 'PLTR' from Yahoo Finance (2020-01-01 to 2026-12-05)...
+[DataLoader] Successfully fetched 1553 bars from Yahoo Finance.
 [DataLoader] Cached data saved to data/data_pltr.rds
 [DataLoader] Loaded 1552 bars for PLTR [2020-09-30 to 2026-12-03]
 [Pipeline] Engineering features with fast_n=20, slow_n=50, look_ahead=7...
 [MS-GARCH] Fitting 2-regime Markov-Switching GARCH (sGARCH/norm) via ML...
-[MS-GARCH] Regime 1 (LOW-VOL):  a0=0.000030, a1=0.0299, b1=0.9193 (pers=0.9492, unc_vol=38.9%)
-[MS-GARCH] Regime 2 (HIGH-VOL): a0=0.001440, a1=0.0002, b1=0.8079 (pers=0.8081, unc_vol=137.5%)
-[MS-GARCH] Transition Matrix: P(1->1)=0.9149, P(2->1)=0.6049 | Steady-State Low/High: 87.7% / 12.3%
+[MS-GARCH] Regime 1 (LOW-VOL):  a0=0.000031, a1=0.0300, b1=0.9191 (pers=0.9491, unc_vol=38.9%)
+[MS-GARCH] Regime 2 (HIGH-VOL): a0=0.001440, a1=0.0002, b1=0.8080 (pers=0.8081, unc_vol=137.5%)
+[MS-GARCH] Transition Matrix: P(1->1)=0.9149, P(2->1)=0.6053 | Steady-State Low/High: 87.7% / 12.3%
 [Pipeline] Complete. Result: 1496 valid observation rows across 27 features.
 [Scanning CRWD] Fetching data, checking earnings & updating rolling model...
-[DataLoader] Attempting to fetch 'CRWD' from Yahoo Finance (2020-01-01 to 2026-12-03)...
-[DataLoader] Successfully fetched 1740 bars from Yahoo Finance.
+[DataLoader] Attempting to fetch 'CRWD' from Yahoo Finance (2020-01-01 to 2026-12-05)...
+[DataLoader] Successfully fetched 1741 bars from Yahoo Finance.
 [DataLoader] Cached data saved to data/data_crwd.rds
 [DataLoader] Loaded 1740 bars for CRWD [2020-01-02 to 2026-12-03]
 [Pipeline] Engineering features with fast_n=20, slow_n=50, look_ahead=7...
 [MS-GARCH] Fitting 2-regime Markov-Switching GARCH (sGARCH/norm) via ML...
-[MS-GARCH] Regime 1 (LOW-VOL):  a0=0.000005, a1=0.0092, b1=0.9766 (pers=0.9858, unc_vol=28.6%)
-[MS-GARCH] Regime 2 (HIGH-VOL): a0=0.000377, a1=0.0904, b1=0.8526 (pers=0.9431, unc_vol=129.2%)
-[MS-GARCH] Transition Matrix: P(1->1)=0.9088, P(2->1)=0.3975 | Steady-State Low/High: 81.3% / 18.7%
+[MS-GARCH] Regime 1 (LOW-VOL):  a0=0.000005, a1=0.0092, b1=0.9766 (pers=0.9858, unc_vol=28.5%)
+[MS-GARCH] Regime 2 (HIGH-VOL): a0=0.000379, a1=0.0902, b1=0.8507 (pers=0.9409, unc_vol=127.2%)
+[MS-GARCH] Transition Matrix: P(1->1)=0.9082, P(2->1)=0.3962 | Steady-State Low/High: 81.2% / 18.8%
 [Pipeline] Complete. Result: 1684 valid observation rows across 27 features.
 [Scanning PANW] Fetching data, checking earnings & updating rolling model...
-[DataLoader] Attempting to fetch 'PANW' from Yahoo Finance (2020-01-01 to 2026-12-03)...
-[DataLoader] Successfully fetched 1740 bars from Yahoo Finance.
+[DataLoader] Attempting to fetch 'PANW' from Yahoo Finance (2020-01-01 to 2026-12-05)...
+[DataLoader] Successfully fetched 1741 bars from Yahoo Finance.
 [DataLoader] Cached data saved to data/data_panw.rds
 [DataLoader] Loaded 1740 bars for PANW [2020-01-02 to 2026-12-03]
 [Pipeline] Engineering features with fast_n=20, slow_n=50, look_ahead=7...
 [MS-GARCH] Fitting 2-regime Markov-Switching GARCH (sGARCH/norm) via ML...
-[MS-GARCH] Regime 1 (LOW-VOL):  a0=0.000001, a1=0.0046, b1=0.9882 (pers=0.9928, unc_vol=16.6%)
-[MS-GARCH] Regime 2 (HIGH-VOL): a0=0.000034, a1=0.0088, b1=0.9856 (pers=0.9944, unc_vol=124.5%)
-[MS-GARCH] Transition Matrix: P(1->1)=0.9300, P(2->1)=0.3543 | Steady-State Low/High: 83.5% / 16.5%
+[MS-GARCH] Regime 1 (LOW-VOL):  a0=0.000001, a1=0.0046, b1=0.9883 (pers=0.9929, unc_vol=16.6%)
+[MS-GARCH] Regime 2 (HIGH-VOL): a0=0.000032, a1=0.0080, b1=0.9865 (pers=0.9945, unc_vol=120.7%)
+[MS-GARCH] Transition Matrix: P(1->1)=0.9300, P(2->1)=0.3496 | Steady-State Low/High: 83.3% / 16.7%
 [Pipeline] Complete. Result: 1684 valid observation rows across 27 features.
 [Scanning ANET] Fetching data, checking earnings & updating rolling model...
-[DataLoader] Attempting to fetch 'ANET' from Yahoo Finance (2020-01-01 to 2026-12-03)...
-[DataLoader] Successfully fetched 1740 bars from Yahoo Finance.
+[DataLoader] Attempting to fetch 'ANET' from Yahoo Finance (2020-01-01 to 2026-12-05)...
+[DataLoader] Successfully fetched 1741 bars from Yahoo Finance.
 [DataLoader] Cached data saved to data/data_anet.rds
 [DataLoader] Loaded 1740 bars for ANET [2020-01-02 to 2026-12-03]
 [Pipeline] Engineering features with fast_n=20, slow_n=50, look_ahead=7...
 [MS-GARCH] Fitting 2-regime Markov-Switching GARCH (sGARCH/norm) via ML...
 [MS-GARCH] Regime 1 (LOW-VOL):  a0=0.000005, a1=0.0230, b1=0.9543 (pers=0.9773, unc_vol=24.6%)
-[MS-GARCH] Regime 2 (HIGH-VOL): a0=0.000916, a1=0.0172, b1=0.8011 (pers=0.8184, unc_vol=112.8%)
-[MS-GARCH] Transition Matrix: P(1->1)=0.9375, P(2->1)=0.6714 | Steady-State Low/High: 91.5% / 8.5%
+[MS-GARCH] Regime 2 (HIGH-VOL): a0=0.000916, a1=0.0172, b1=0.8011 (pers=0.8183, unc_vol=112.7%)
+[MS-GARCH] Transition Matrix: P(1->1)=0.9375, P(2->1)=0.6713 | Steady-State Low/High: 91.5% / 8.5%
 [Pipeline] Complete. Result: 1684 valid observation rows across 27 features.
 [Scanning VST] Fetching data, checking earnings & updating rolling model...
-[DataLoader] Attempting to fetch 'XLI' from Yahoo Finance (2020-01-01 to 2026-12-03)...
-[DataLoader] Successfully fetched 1740 bars from Yahoo Finance.
+[DataLoader] Attempting to fetch 'XLI' from Yahoo Finance (2020-01-01 to 2026-12-05)...
+[DataLoader] Successfully fetched 1741 bars from Yahoo Finance.
 [DataLoader] Cached data saved to data/data_xli.rds
 [DataLoader] Loaded 1740 bars for XLI [2020-01-02 to 2026-12-03]
-[DataLoader] Attempting to fetch 'VST' from Yahoo Finance (2020-01-01 to 2026-12-03)...
-[DataLoader] Successfully fetched 1740 bars from Yahoo Finance.
+[DataLoader] Attempting to fetch 'VST' from Yahoo Finance (2020-01-01 to 2026-12-05)...
+[DataLoader] Successfully fetched 1741 bars from Yahoo Finance.
 [DataLoader] Cached data saved to data/data_vst.rds
 [DataLoader] Loaded 1740 bars for VST [2020-01-02 to 2026-12-03]
 [Pipeline] Engineering features with fast_n=20, slow_n=50, look_ahead=7...
 [MS-GARCH] Fitting 2-regime Markov-Switching GARCH (sGARCH/norm) via ML...
-[MS-GARCH] Regime 1 (LOW-VOL):  a0=0.000014, a1=0.0499, b1=0.9093 (pers=0.9592, unc_vol=29.1%)
-[MS-GARCH] Regime 2 (HIGH-VOL): a0=0.000704, a1=0.0033, b1=0.9126 (pers=0.9159, unc_vol=145.2%)
-[MS-GARCH] Transition Matrix: P(1->1)=0.9703, P(2->1)=0.6395 | Steady-State Low/High: 95.6% / 4.4%
+[MS-GARCH] Regime 1 (LOW-VOL):  a0=0.000014, a1=0.0500, b1=0.9092 (pers=0.9592, unc_vol=29.1%)
+[MS-GARCH] Regime 2 (HIGH-VOL): a0=0.000703, a1=0.0033, b1=0.9128 (pers=0.9160, unc_vol=145.3%)
+[MS-GARCH] Transition Matrix: P(1->1)=0.9703, P(2->1)=0.6390 | Steady-State Low/High: 95.6% / 4.4%
 [Pipeline] Complete. Result: 1684 valid observation rows across 27 features.
 [Scanning CEG] Fetching data, checking earnings & updating rolling model...
-[DataLoader] Attempting to fetch 'CEG' from Yahoo Finance (2020-01-01 to 2026-12-03)...
-[DataLoader] Successfully fetched 1224 bars from Yahoo Finance.
+[DataLoader] Attempting to fetch 'CEG' from Yahoo Finance (2020-01-01 to 2026-12-05)...
+[DataLoader] Successfully fetched 1225 bars from Yahoo Finance.
 [DataLoader] Cached data saved to data/data_ceg.rds
 [DataLoader] Loaded 1224 bars for CEG [2022-01-19 to 2026-12-03]
 [Pipeline] Engineering features with fast_n=20, slow_n=50, look_ahead=7...
 [MS-GARCH] Fitting 2-regime Markov-Switching GARCH (sGARCH/norm) via ML...
-[MS-GARCH] Regime 1 (LOW-VOL):  a0=0.000006, a1=0.0258, b1=0.9477 (pers=0.9735, unc_vol=23.7%)
-[MS-GARCH] Regime 2 (HIGH-VOL): a0=0.000528, a1=0.0905, b1=0.8665 (pers=0.9570, unc_vol=175.9%)
-[MS-GARCH] Transition Matrix: P(1->1)=0.9144, P(2->1)=0.8200 | Steady-State Low/High: 90.6% / 9.4%
+[MS-GARCH] Regime 1 (LOW-VOL):  a0=0.000006, a1=0.0257, b1=0.9478 (pers=0.9735, unc_vol=23.7%)
+[MS-GARCH] Regime 2 (HIGH-VOL): a0=0.000527, a1=0.0904, b1=0.8666 (pers=0.9571, unc_vol=175.8%)
+[MS-GARCH] Transition Matrix: P(1->1)=0.9143, P(2->1)=0.8193 | Steady-State Low/High: 90.5% / 9.5%
 [Pipeline] Complete. Result: 1168 valid observation rows across 27 features.
 [Scanning GEV] Fetching data, checking earnings & updating rolling model...
-[DataLoader] Attempting to fetch 'GEV' from Yahoo Finance (2020-01-01 to 2026-12-03)...
-[DataLoader] Successfully fetched 675 bars from Yahoo Finance.
+[DataLoader] Attempting to fetch 'GEV' from Yahoo Finance (2020-01-01 to 2026-12-05)...
+[DataLoader] Successfully fetched 676 bars from Yahoo Finance.
 [DataLoader] Cached data saved to data/data_gev.rds
 [DataLoader] Loaded 675 bars for GEV [2024-03-27 to 2026-12-03]
 [Pipeline] Engineering features with fast_n=20, slow_n=50, look_ahead=7...
 [MS-GARCH] Fitting 2-regime Markov-Switching GARCH (sGARCH/norm) via ML...
-[MS-GARCH] Regime 1 (LOW-VOL):  a0=0.000219, a1=0.0705, b1=0.5569 (pers=0.6273, unc_vol=38.5%)
-[MS-GARCH] Regime 2 (HIGH-VOL): a0=0.002040, a1=0.0002, b1=0.4917 (pers=0.4918, unc_vol=100.6%)
-[MS-GARCH] Transition Matrix: P(1->1)=0.8673, P(2->1)=0.7511 | Steady-State Low/High: 85.0% / 15.0%
+[MS-GARCH] Regime 1 (LOW-VOL):  a0=0.000224, a1=0.0714, b1=0.5461 (pers=0.6174, unc_vol=38.4%)
+[MS-GARCH] Regime 2 (HIGH-VOL): a0=0.002173, a1=0.0001, b1=0.4565 (pers=0.4566, unc_vol=100.4%)
+[MS-GARCH] Transition Matrix: P(1->1)=0.8663, P(2->1)=0.7499 | Steady-State Low/High: 84.9% / 15.1%
 [Pipeline] Complete. Result: 619 valid observation rows across 27 features.
 [Scanning VRT] Fetching data, checking earnings & updating rolling model...
-[DataLoader] Attempting to fetch 'VRT' from Yahoo Finance (2020-01-01 to 2026-12-03)...
-[DataLoader] Successfully fetched 1740 bars from Yahoo Finance.
+[DataLoader] Attempting to fetch 'VRT' from Yahoo Finance (2020-01-01 to 2026-12-05)...
+[DataLoader] Successfully fetched 1741 bars from Yahoo Finance.
 [DataLoader] Cached data saved to data/data_vrt.rds
 [DataLoader] Loaded 1740 bars for VRT [2020-01-02 to 2026-12-03]
 [Pipeline] Engineering features with fast_n=20, slow_n=50, look_ahead=7...
 [MS-GARCH] Fitting 2-regime Markov-Switching GARCH (sGARCH/norm) via ML...
-[MS-GARCH] Regime 1 (LOW-VOL):  a0=0.000007, a1=0.0424, b1=0.9395 (pers=0.9819, unc_vol=31.3%)
-[MS-GARCH] Regime 2 (HIGH-VOL): a0=0.001424, a1=0.0003, b1=0.9283 (pers=0.9286, unc_vol=224.2%)
-[MS-GARCH] Transition Matrix: P(1->1)=0.9748, P(2->1)=0.9679 | Steady-State Low/High: 97.5% / 2.5%
+[MS-GARCH] Regime 1 (LOW-VOL):  a0=0.000005, a1=0.0291, b1=0.9559 (pers=0.9850, unc_vol=30.2%)
+[MS-GARCH] Regime 2 (HIGH-VOL): a0=0.004470, a1=0.0007, b1=0.7241 (pers=0.7249, unc_vol=202.3%)
+[MS-GARCH] Transition Matrix: P(1->1)=0.9808, P(2->1)=0.5305 | Steady-State Low/High: 96.5% / 3.5%
 [Pipeline] Complete. Result: 1684 valid observation rows across 27 features.
 [Scanning CRDO] Fetching data, checking earnings & updating rolling model...
-[DataLoader] Attempting to fetch 'CRDO' from Yahoo Finance (2020-01-01 to 2026-12-03)...
-[DataLoader] Successfully fetched 1218 bars from Yahoo Finance.
+[DataLoader] Attempting to fetch 'CRDO' from Yahoo Finance (2020-01-01 to 2026-12-05)...
+[DataLoader] Successfully fetched 1219 bars from Yahoo Finance.
 [DataLoader] Cached data saved to data/data_crdo.rds
 [DataLoader] Loaded 1218 bars for CRDO [2022-01-27 to 2026-12-03]
 [Pipeline] Engineering features with fast_n=20, slow_n=50, look_ahead=7...
 [MS-GARCH] Fitting 2-regime Markov-Switching GARCH (sGARCH/norm) via ML...
-[MS-GARCH] Regime 1 (LOW-VOL):  a0=0.000237, a1=0.1237, b1=0.7398 (pers=0.8635, unc_vol=66.1%)
-[MS-GARCH] Regime 2 (HIGH-VOL): a0=0.011709, a1=0.0178, b1=0.7507 (pers=0.7685, unc_vol=357.0%)
+[MS-GARCH] Regime 1 (LOW-VOL):  a0=0.000237, a1=0.1237, b1=0.7399 (pers=0.8636, unc_vol=66.1%)
+[MS-GARCH] Regime 2 (HIGH-VOL): a0=0.011799, a1=0.0180, b1=0.7488 (pers=0.7668, unc_vol=357.0%)
 [MS-GARCH] Transition Matrix: P(1->1)=0.9807, P(2->1)=0.9970 | Steady-State Low/High: 98.1% / 1.9%
 [Pipeline] Complete. Result: 1162 valid observation rows across 27 features.
 
@@ -334,83 +337,83 @@
  Macro Gate: DEFENSIVE (Risk-Off) | Max Positions: 2 | Buy Threshold: P(Up) >= 65.0% (Hybrid: 60.0% for RS > +5.0%)
 ========================================================================================
  Rank Symbol                   Sector   Price  P_Up Score Signal RS_SPY ATR_Ext
-    1    WDC           Semiconductors $333.10 63.4% 0.000   HOLD  +6.5%   +0.7x
-    2   CRWD      Enterprise_Software $275.54 63.0% 0.000   HOLD +18.0%   +2.4x
-    3   MSFT             MegaCap_Tech $467.69 61.5% 0.000   HOLD -12.2%   -0.2x
-    4   SNDK           Semiconductors  $91.19 61.0% 0.000   HOLD -33.2%   +0.9x
-    5    STX           Semiconductors $583.92 60.4% 0.000   HOLD  +8.5%   +0.6x
-    6     MU           Semiconductors $757.79 58.8% 0.000   HOLD  -1.0%   +1.2x
-    7   AAPL             MegaCap_Tech $346.05 57.2% 0.000   HOLD  +2.7%   -0.9x
-    8    VRT             General_Tech $207.71 56.4% 0.000   HOLD  +4.7%   +1.1x
-    9   ANET Cybersecurity_Networking $201.43 55.6% 0.000   HOLD +16.5%   +1.1x
-   10   PANW      Enterprise_Software $471.84 55.0% 0.000   HOLD +39.3%   +2.5x
-   11    AMD           Semiconductors $483.64 53.4% 0.000   HOLD  +2.6%   +1.0x
-   12   SOXL           Semiconductors  $46.58 53.4% 0.000   HOLD -26.5%   +0.9x
-   13   NVDA           Semiconductors $149.72 53.2% 0.000   HOLD -21.5%   +0.6x
-   14   TSLA             MegaCap_Tech $426.65 49.6% 0.000   HOLD +14.5%   +0.7x
-   15    QLD                Index_ETF  $76.28 49.1% 0.000   HOLD  -4.2%   +1.1x
-   16    CEG         Power_Industrial $265.46 49.0% 0.000   HOLD +11.7%   +1.4x
-   17   META             MegaCap_Tech $629.07 48.4% 0.000   HOLD  +3.5%   +0.3x
-   18   PLTR      Enterprise_Software $183.42 48.3% 0.000   HOLD +10.5%   +1.3x
-   19    GEV         Power_Industrial $849.82 48.2% 0.000   HOLD  +5.7%   +1.6x
-   20    SMH           Semiconductors $466.28 46.7% 0.000   HOLD  -3.8%   +1.0x
-   21   AVGO           Semiconductors $342.20 44.6% 0.000   HOLD  +8.8%   +0.6x
-   22    VST         Power_Industrial $135.04 43.8% 0.000   HOLD +15.9%   +1.1x
-   23   CRDO             General_Tech $112.60 43.7% 0.000   HOLD -13.8%   +0.1x
-   24   LITE Cybersecurity_Networking $620.00 39.3% 0.000   CASH  +2.6%   +1.2x
-   25   IONQ    Hardware_EmergingTech  $34.65 38.1% 0.000   CASH +21.0%   +3.3x
+    1   CRWD      Enterprise_Software $271.62 64.1% 0.000   HOLD +16.3%   +2.2x
+    2    WDC           Semiconductors $329.78 63.4% 0.000   HOLD  +5.4%   +0.6x
+    3   MSFT             MegaCap_Tech $467.11 61.3% 0.000   HOLD -12.4%   -0.2x
+    4   SNDK           Semiconductors $101.12 61.1% 0.000   HOLD -18.4%   +1.4x
+    5    STX           Semiconductors $581.69 60.4% 0.000   HOLD  +8.0%   +0.6x
+    6     MU           Semiconductors $761.10 58.8% 0.000   HOLD  -0.7%   +1.2x
+    7   AAPL             MegaCap_Tech $346.85 57.2% 0.000   HOLD  +2.8%   -0.8x
+    8    VRT             General_Tech $205.54 56.4% 0.000   HOLD  +3.6%   +1.0x
+    9   ANET Cybersecurity_Networking $201.15 55.6% 0.000   HOLD +16.3%   +1.1x
+   10   PANW      Enterprise_Software $461.91 55.0% 0.000   HOLD +36.3%   +2.2x
+   11    AMD           Semiconductors $490.43 53.4% 0.000   HOLD  +3.9%   +1.1x
+   12   SOXL           Semiconductors  $47.62 53.4% 0.000   HOLD -25.0%   +1.0x
+   13   NVDA           Semiconductors $150.57 53.2% 0.000   HOLD -21.2%   +0.6x
+   14   TSLA             MegaCap_Tech $424.76 49.6% 0.000   HOLD +13.9%   +0.7x
+   15    QLD                Index_ETF  $76.45 49.2% 0.000   HOLD  -4.1%   +1.1x
+   16    CEG         Power_Industrial $263.50 49.0% 0.000   HOLD +10.8%   +1.2x
+   17   META             MegaCap_Tech $627.51 48.4% 0.000   HOLD  +3.2%   +0.3x
+   18   PLTR      Enterprise_Software $181.77 48.0% 0.000   HOLD  +9.5%   +1.1x
+   19    SMH           Semiconductors $469.17 47.8% 0.000   HOLD  -3.4%   +1.0x
+   20    GEV         Power_Industrial $841.39 47.8% 0.000   HOLD  +4.6%   +1.5x
+   21   AVGO           Semiconductors $344.08 44.6% 0.000   HOLD  +9.3%   +0.7x
+   22   CRDO             General_Tech $113.55 44.6% 0.000   HOLD -13.2%   +0.2x
+   23    VST         Power_Industrial $133.72 43.4% 0.000   HOLD +14.8%   +1.0x
+   24   LITE Cybersecurity_Networking $612.64 39.8% 0.000   CASH  +1.4%   +1.1x
+   25   IONQ    Hardware_EmergingTech  $34.64 38.0% 0.000   CASH +20.9%   +3.3x
         Weekly         Earnings               Filter_Note GARCH_Vol P_HighVol
-  -3.8% [BEAR] 2027-01-28 (56d) BaseRateOnly (0/27 coefs)     91.3%     10.9%
-  -1.0% [BEAR] 2027-03-02 (89d)          Below 65% Cutoff     59.1%     99.8%
-  -1.2% [BEAR] 2027-01-27 (55d)          Below 65% Cutoff     27.1%      6.6%
- -16.5% [BEAR] 2027-02-10 (69d) BaseRateOnly (0/27 coefs)    125.0%     83.6%
-  -5.9% [BEAR] 2027-01-26 (54d) BaseRateOnly (0/27 coefs)     87.9%      8.3%
-  -6.0% [BEAR] 2026-12-17 (14d) BaseRateOnly (0/27 coefs)    101.5%     10.5%
-  +0.5% [BULL] 2027-01-28 (56d) BaseRateOnly (0/27 coefs)     23.2%     16.6%
-  -3.1% [BEAR] 2027-02-10 (69d) BaseRateOnly (0/27 coefs)     90.4%      1.0%
-  -1.0% [BEAR] 2027-02-09 (68d) BaseRateOnly (0/27 coefs)     66.0%      4.7%
-  +0.0% [BULL] 2027-02-16 (75d) BaseRateOnly (0/27 coefs)     53.4%    100.0%
-  -4.0% [BEAR] 2027-02-02 (61d) BaseRateOnly (0/27 coefs)     85.8%     23.0%
- -28.6% [BEAR]         None/ETF BaseRateOnly (0/27 coefs)    232.0%     13.3%
-  -7.8% [BEAR] 2027-02-24 (83d) BaseRateOnly (0/27 coefs)     63.3%     62.4%
-  +0.8% [BULL] 2027-01-27 (55d) BaseRateOnly (0/27 coefs)     59.8%      7.7%
-  -4.2% [BEAR]         None/ETF          Below 65% Cutoff     71.7%      4.1%
-  -1.0% [BEAR] 2027-02-24 (83d) BaseRateOnly (0/27 coefs)     54.8%      4.5%
-  -2.2% [BEAR] 2027-01-27 (55d) BaseRateOnly (0/27 coefs)     43.4%      2.7%
-  -2.1% [BEAR] 2027-02-01 (60d)          Below 65% Cutoff     67.2%      4.5%
-  -3.1% [BEAR] 2027-01-27 (55d)          Below 65% Cutoff     53.8%     13.5%
-  -4.5% [BEAR]         None/ETF          Below 65% Cutoff     69.0%      6.3%
-  -1.0% [BEAR]  2026-12-09 (6d)          Below 65% Cutoff     55.4%      5.0%
-  -2.4% [BEAR] 2027-02-25 (84d)          Below 65% Cutoff     58.3%      1.4%
- -11.2% [BEAR] 2027-03-03 (90d)          Below 65% Cutoff    104.4%      0.5%
- -10.7% [BEAR] 2027-02-02 (61d)             Bearish Model    111.5%      5.3%
-  -4.3% [BEAR] 2027-02-24 (83d)             Bearish Model    107.9%     47.0%
+  -1.1% [BEAR] 2027-03-02 (87d)          Below 65% Cutoff     59.1%     99.0%
+  -3.9% [BEAR] 2027-01-28 (54d) BaseRateOnly (0/27 coefs)     91.3%     10.5%
+  -1.3% [BEAR] 2027-01-27 (53d)          Below 65% Cutoff     27.1%      7.2%
+ -14.4% [BEAR] 2027-02-10 (67d) BaseRateOnly (0/27 coefs)    122.9%     96.3%
+  -6.0% [BEAR] 2027-01-26 (52d) BaseRateOnly (0/27 coefs)     87.9%      8.3%
+  -5.9% [BEAR] 2026-12-17 (12d) BaseRateOnly (0/27 coefs)    101.5%     10.8%
+  +0.5% [BULL] 2027-01-28 (54d) BaseRateOnly (0/27 coefs)     23.2%     14.0%
+  -3.2% [BEAR] 2027-02-10 (67d) BaseRateOnly (0/27 coefs)     85.0%      1.0%
+  -1.0% [BEAR] 2027-02-09 (66d) BaseRateOnly (0/27 coefs)     66.0%      4.6%
+  -0.1% [BEAR] 2027-02-16 (73d) BaseRateOnly (0/27 coefs)     53.3%    100.0%
+  -3.8% [BEAR] 2027-02-02 (59d) BaseRateOnly (0/27 coefs)     85.8%     25.7%
+ -27.8% [BEAR]         None/ETF BaseRateOnly (0/27 coefs)    232.2%     14.1%
+  -7.7% [BEAR] 2027-02-24 (81d) BaseRateOnly (0/27 coefs)     63.3%     60.4%
+  +0.8% [BULL] 2027-01-27 (53d) BaseRateOnly (0/27 coefs)     59.8%      7.6%
+  -4.2% [BEAR]         None/ETF          Below 65% Cutoff     72.9%     27.0%
+  -1.1% [BEAR] 2027-02-24 (81d) BaseRateOnly (0/27 coefs)     54.8%      4.1%
+  -2.2% [BEAR] 2027-01-27 (53d) BaseRateOnly (0/27 coefs)     43.4%      3.1%
+  -2.1% [BEAR] 2027-02-01 (58d)          Below 65% Cutoff     67.2%      4.7%
+  -4.5% [BEAR]         None/ETF          Below 65% Cutoff     69.0%      6.6%
+  -3.2% [BEAR] 2027-01-27 (53d)          Below 65% Cutoff     53.7%      9.7%
+  -0.9% [BEAR]  2026-12-09 (4d)          Below 65% Cutoff     55.4%      5.1%
+ -11.1% [BEAR] 2027-03-03 (88d)          Below 65% Cutoff    104.4%      0.5%
+  -2.5% [BEAR] 2027-02-25 (82d)          Below 65% Cutoff     58.4%      1.3%
+ -10.9% [BEAR] 2027-02-02 (59d)             Bearish Model    111.4%      5.1%
+  -4.3% [BEAR] 2027-02-24 (81d)             Bearish Model    107.9%     46.4%
         Stop_Loss      Take_Profit
- $294.76 (-11.5%) $390.60 (+17.3%)
-  $255.02 (-7.4%) $306.31 (+11.2%)
-  $451.72 (-3.4%)  $491.64 (+5.1%)
-  $76.83 (-15.8%) $112.74 (+23.6%)
- $519.24 (-11.1%) $680.96 (+16.6%)
- $660.89 (-12.8%) $903.14 (+19.2%)
-  $335.94 (-2.9%)  $361.20 (+4.4%)
- $184.05 (-11.4%) $243.19 (+17.1%)
-  $184.68 (-8.3%) $226.56 (+12.5%)
-  $440.10 (-6.7%) $519.44 (+10.1%)
- $431.38 (-10.8%) $562.03 (+16.2%)
-  $32.96 (-29.2%)  $67.01 (+43.9%)
-  $137.79 (-8.0%) $167.62 (+12.0%)
-  $394.49 (-7.5%) $474.89 (+11.3%)
-   $69.39 (-9.0%)  $86.61 (+13.5%)
-  $247.12 (-6.9%) $292.96 (+10.4%)
-  $594.66 (-5.5%)  $680.68 (+8.2%)
-  $167.89 (-8.5%) $206.71 (+12.7%)
-  $792.22 (-6.8%) $936.21 (+10.2%)
-  $425.76 (-8.7%) $527.05 (+13.0%)
-  $318.31 (-7.0%) $378.04 (+10.5%)
-  $125.11 (-7.4%) $149.93 (+11.0%)
-  $97.79 (-13.2%) $134.81 (+19.7%)
- $532.93 (-14.0%) $750.60 (+21.1%)
-  $29.94 (-13.6%)  $41.72 (+20.4%)
+  $251.41 (-7.4%) $301.94 (+11.2%)
+ $291.83 (-11.5%) $386.70 (+17.3%)
+  $451.16 (-3.4%)  $491.04 (+5.1%)
+  $85.46 (-15.5%) $124.61 (+23.2%)
+ $517.25 (-11.1%) $678.35 (+16.6%)
+ $663.73 (-12.8%) $907.15 (+19.2%)
+  $336.72 (-2.9%)  $362.04 (+4.4%)
+ $183.53 (-10.7%) $238.56 (+16.1%)
+  $184.42 (-8.3%) $226.24 (+12.5%)
+  $430.88 (-6.7%) $508.45 (+10.1%)
+ $437.42 (-10.8%) $569.95 (+16.2%)
+  $33.69 (-29.3%)  $68.51 (+43.9%)
+  $138.57 (-8.0%) $168.57 (+12.0%)
+  $392.74 (-7.5%) $472.79 (+11.3%)
+   $69.42 (-9.2%)  $86.99 (+13.8%)
+  $245.30 (-6.9%) $290.79 (+10.4%)
+  $593.17 (-5.5%)  $679.02 (+8.2%)
+  $166.38 (-8.5%) $204.85 (+12.7%)
+  $428.39 (-8.7%) $530.35 (+13.0%)
+  $784.45 (-6.8%) $926.80 (+10.2%)
+  $320.05 (-7.0%) $380.12 (+10.5%)
+  $98.61 (-13.2%) $135.95 (+19.7%)
+  $123.89 (-7.4%) $148.47 (+11.0%)
+ $526.64 (-14.0%) $741.64 (+21.1%)
+  $29.93 (-13.6%)  $41.70 (+20.4%)
 
 ========================================================================================
                         MY PORTFOLIO HOLDINGS & CASH MONITOR
