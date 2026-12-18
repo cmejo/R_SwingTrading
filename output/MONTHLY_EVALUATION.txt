@@ -3,37 +3,37 @@
  MONTHLY STRATEGY HEALTH EVALUATION | SNDK (PAST 30 DAYS)
 ========================================================================
 
-[DataLoader] Loaded 459 bars for SNDK [2025-02-13 to 2026-12-10]
+[DataLoader] Loaded 464 bars for SNDK [2025-02-13 to 2026-12-17]
 [Pipeline] Engineering features with fast_n=20, slow_n=50, look_ahead=5...
 [MS-GARCH] Fitting 2-regime Markov-Switching GARCH (sGARCH/norm) via ML...
-[MS-GARCH] Regime 1 (LOW-VOL):  a0=0.001940, a1=0.0336, b1=0.6420 (pers=0.6756, unc_vol=122.7%)
-[MS-GARCH] Regime 2 (HIGH-VOL): a0=0.000698, a1=0.9672, b1=0.0324 (pers=0.9996, unc_vol=4194.8%)
-[MS-GARCH] Transition Matrix: P(1->1)=0.9913, P(2->1)=0.0146 | Steady-State Low/High: 62.7% / 37.3%
-[Pipeline] Complete. Result: 405 valid observation rows across 27 features.
-[LogisticModel] Training set: 370 bars (2025-04-25 to 2026-10-14 | 7-day embargo applied)
-[LogisticModel] Testing set:  30 bars (2026-10-22 to 2026-12-03)
+[MS-GARCH] Regime 1 (LOW-VOL):  a0=0.001938, a1=0.0359, b1=0.6345 (pers=0.6704, unc_vol=121.7%)
+[MS-GARCH] Regime 2 (HIGH-VOL): a0=0.000702, a1=0.9681, b1=0.0316 (pers=0.9996, unc_vol=4206.5%)
+[MS-GARCH] Transition Matrix: P(1->1)=0.9917, P(2->1)=0.0144 | Steady-State Low/High: 63.3% / 36.7%
+[Pipeline] Complete. Result: 410 valid observation rows across 27 features.
+[LogisticModel] Training set: 375 bars (2025-04-25 to 2026-10-21 | 7-day embargo applied)
+[LogisticModel] Testing set:  30 bars (2026-10-29 to 2026-12-10)
 [LogisticModel] Fitting cv.glmnet with alpha=0.50 (ElasticNet + Purged CV)...
 ------------------------------------------------------------------------
- EVALUATION PERIOD: 2026-10-22 to 2026-12-03 (30 Trading Days)
+ EVALUATION PERIOD: 2026-10-29 to 2026-12-10 (30 Trading Days)
 ------------------------------------------------------------------------
                                Strategy Cumulative_Return Annualized_Return
- ML Swing Strategy (GARCH Vol-Targeted)           -31.59%           -96.31%
-                 Classic MA Trend Cross           +12.57%          +179.76%
-                     Buy & Hold (Close)           -35.84%           -97.89%
+ ML Swing Strategy (GARCH Vol-Targeted)           -43.02%           -99.25%
+                 Classic MA Trend Cross            -4.90%           -35.36%
+                     Buy & Hold (Close)           -48.62%           -99.69%
  Annualized_Vol Sharpe_Ratio Sortino_Ratio Max_Drawdown Calmar_Ratio Win_Rate
-        115.85%        -2.25         -2.87      -51.51%        -1.87    41.4%
-         40.42%         2.73          9.26       -4.05%        44.41    66.7%
-        142.58%        -1.98         -2.56      -58.08%        -1.69    41.4%
+        117.04%        -3.56         -4.31      -42.91%        -2.31    37.9%
+         60.79%        -0.42         -0.59      -16.62%        -2.13    50.0%
+        144.21%        -3.25         -4.02      -48.83%        -2.04    37.9%
  Profit_Factor
-          0.70
-          4.14
-          0.73
+          0.57
+          0.88
+          0.60
 
 ========================================================================
  STRATEGY HEALTH VERDICT: [UNDERPERFORMING (REVIEW SIZING / MARKET REGIME)]
 ========================================================================
  X Profit Factor fell below 1.0 over this window. Market may be in prolonged non-trending chop.
- ✓ Maximum Drawdown (-51.51%) remained strictly within normal boundaries.
+ ✓ Maximum Drawdown (-42.91%) remained strictly within normal boundaries.
 ========================================================================
 
 null device 
