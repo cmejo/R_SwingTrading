@@ -4,32 +4,32 @@
 ========================================================================================
  1. MACRO MARKET & VOLATILITY REGIME GATE (QQQ + VIX DUAL FILTER)
 ========================================================================================
-[DataLoader] Attempting to fetch 'QQQ' from Yahoo Finance (2020-01-01 to 2026-12-24)...
+[DataLoader] Attempting to fetch 'QQQ' from Yahoo Finance (2020-01-01 to 2026-12-25)...
 [DataLoader] Successfully fetched 1755 bars from Yahoo Finance.
 [DataLoader] Cached data saved to data/data_qqq.rds
 [DataLoader] Loaded 1755 bars for QQQ [2020-01-02 to 2026-12-24]
-[DataLoader] Attempting to fetch 'SPY' from Yahoo Finance (2020-01-01 to 2026-12-24)...
+[DataLoader] Attempting to fetch 'SPY' from Yahoo Finance (2020-01-01 to 2026-12-25)...
 [DataLoader] Successfully fetched 1755 bars from Yahoo Finance.
 [DataLoader] Cached data saved to data/data_spy.rds
 [DataLoader] Loaded 1755 bars for SPY [2020-01-02 to 2026-12-24]
-[DataLoader] Attempting to fetch 'GLD' from Yahoo Finance (2020-01-01 to 2026-12-24)...
+[DataLoader] Attempting to fetch 'GLD' from Yahoo Finance (2020-01-01 to 2026-12-25)...
 [DataLoader] Successfully fetched 1755 bars from Yahoo Finance.
 [DataLoader] Cached data saved to data/data_gld.rds
 [DataLoader] Loaded 1755 bars for GLD [2020-01-02 to 2026-12-24]
-[DataLoader] Attempting to fetch 'FNGD' from Yahoo Finance (2020-01-01 to 2026-12-24)...
+[DataLoader] Attempting to fetch 'FNGD' from Yahoo Finance (2020-01-01 to 2026-12-25)...
 [DataLoader] Successfully fetched 1755 bars from Yahoo Finance.
 [DataLoader] Cached data saved to data/data_fngd.rds
 [DataLoader] Loaded 1755 bars for FNGD [2020-01-02 to 2026-12-24]
-[DataLoader] Attempting to fetch 'SQQQ' from Yahoo Finance (2020-01-01 to 2026-12-24)...
+[DataLoader] Attempting to fetch 'SQQQ' from Yahoo Finance (2020-01-01 to 2026-12-25)...
 [DataLoader] Successfully fetched 1755 bars from Yahoo Finance.
 [DataLoader] Cached data saved to data/data_sqqq.rds
 [DataLoader] Loaded 1755 bars for SQQQ [2020-01-02 to 2026-12-24]
-[DataLoader] Attempting to fetch 'SGOV' from Yahoo Finance (2020-01-01 to 2026-12-24)...
+[DataLoader] Attempting to fetch 'SGOV' from Yahoo Finance (2020-01-01 to 2026-12-25)...
 [DataLoader] Successfully fetched 1652 bars from Yahoo Finance.
 [DataLoader] Cached data saved to data/data_sgov.rds
 [DataLoader] Loaded 1652 bars for SGOV [2020-06-01 to 2026-12-24]
-[DataLoader] Attempting to fetch '^VIX' from Yahoo Finance (2020-01-01 to 2026-12-24)...
-[DataLoader] Successfully fetched 1821 bars from Yahoo Finance.
+[DataLoader] Attempting to fetch '^VIX' from Yahoo Finance (2020-01-01 to 2026-12-25)...
+[DataLoader] Successfully fetched 1822 bars from Yahoo Finance.
 [DataLoader] Cached data saved to data/data__vix.rds
 [DataLoader] Loaded 1758 bars for ^VIX [2020-01-02 to 2026-12-24]
  Estimating Two-Regime MS-GARCH Market Volatility on SPY...
@@ -49,19 +49,22 @@
  2. SCANNING WATCHLIST (25 ASSETS) WITH WALK-FORWARD RETRAINING
 ========================================================================================
 [Scanning SNDK] Fetching data, checking earnings & updating rolling model...
-[DataLoader] Attempting to fetch 'SMH' from Yahoo Finance (2020-01-01 to 2026-12-24)...
+[DataLoader] Attempting to fetch 'SMH' from Yahoo Finance (2020-01-01 to 2026-12-25)...
 [DataLoader] Successfully fetched 1755 bars from Yahoo Finance.
 [DataLoader] Cached data saved to data/data_smh.rds
 [DataLoader] Loaded 1755 bars for SMH [2020-01-02 to 2026-12-24]
-[DataLoader] Loaded 467 bars for SNDK [2025-02-13 to 2026-12-23]
+[DataLoader] Attempting to fetch 'SNDK' from Yahoo Finance (2020-01-01 to 2026-12-25)...
+[DataLoader] Successfully fetched 469 bars from Yahoo Finance.
+[DataLoader] Cached data saved to data/data_sndk.rds
+[DataLoader] Loaded 469 bars for SNDK [2025-02-13 to 2026-12-24]
 [Pipeline] Engineering features with fast_n=20, slow_n=50, look_ahead=7...
 [MS-GARCH] Fitting 2-regime Markov-Switching GARCH (sGARCH/norm) via ML...
-[MS-GARCH] Regime 1 (LOW-VOL):  a0=0.000002, a1=0.0029, b1=0.9929 (pers=0.9958, unc_vol=31.3%)
-[MS-GARCH] Regime 2 (HIGH-VOL): a0=0.001422, a1=0.0001, b1=0.7855 (pers=0.7856, unc_vol=129.3%)
-[MS-GARCH] Transition Matrix: P(1->1)=0.9519, P(2->1)=0.0314 | Steady-State Low/High: 39.5% / 60.5%
-[Pipeline] Complete. Result: 411 valid observation rows across 27 features.
+[MS-GARCH] Regime 1 (LOW-VOL):  a0=0.000002, a1=0.0031, b1=0.9926 (pers=0.9957, unc_vol=30.5%)
+[MS-GARCH] Regime 2 (HIGH-VOL): a0=0.001386, a1=0.0000, b1=0.7934 (pers=0.7934, unc_vol=130.0%)
+[MS-GARCH] Transition Matrix: P(1->1)=0.9497, P(2->1)=0.0356 | Steady-State Low/High: 41.4% / 58.6%
+[Pipeline] Complete. Result: 413 valid observation rows across 27 features.
 [Scanning NVDA] Fetching data, checking earnings & updating rolling model...
-[DataLoader] Attempting to fetch 'NVDA' from Yahoo Finance (2020-01-01 to 2026-12-24)...
+[DataLoader] Attempting to fetch 'NVDA' from Yahoo Finance (2020-01-01 to 2026-12-25)...
 [DataLoader] Successfully fetched 1755 bars from Yahoo Finance.
 [DataLoader] Cached data saved to data/data_nvda.rds
 [DataLoader] Loaded 1755 bars for NVDA [2020-01-02 to 2026-12-24]
@@ -72,7 +75,7 @@
 [MS-GARCH] Transition Matrix: P(1->1)=0.9859, P(2->1)=0.0225 | Steady-State Low/High: 61.5% / 38.5%
 [Pipeline] Complete. Result: 1699 valid observation rows across 27 features.
 [Scanning AAPL] Fetching data, checking earnings & updating rolling model...
-[DataLoader] Attempting to fetch 'AAPL' from Yahoo Finance (2020-01-01 to 2026-12-24)...
+[DataLoader] Attempting to fetch 'AAPL' from Yahoo Finance (2020-01-01 to 2026-12-25)...
 [DataLoader] Successfully fetched 1755 bars from Yahoo Finance.
 [DataLoader] Cached data saved to data/data_aapl.rds
 [DataLoader] Loaded 1755 bars for AAPL [2020-01-02 to 2026-12-24]
@@ -83,7 +86,7 @@
 [MS-GARCH] Transition Matrix: P(1->1)=0.8208, P(2->1)=0.6693 | Steady-State Low/High: 78.9% / 21.1%
 [Pipeline] Complete. Result: 1699 valid observation rows across 27 features.
 [Scanning AMD] Fetching data, checking earnings & updating rolling model...
-[DataLoader] Attempting to fetch 'AMD' from Yahoo Finance (2020-01-01 to 2026-12-24)...
+[DataLoader] Attempting to fetch 'AMD' from Yahoo Finance (2020-01-01 to 2026-12-25)...
 [DataLoader] Successfully fetched 1755 bars from Yahoo Finance.
 [DataLoader] Cached data saved to data/data_amd.rds
 [DataLoader] Loaded 1755 bars for AMD [2020-01-02 to 2026-12-24]
@@ -94,7 +97,7 @@
 [MS-GARCH] Transition Matrix: P(1->1)=0.7382, P(2->1)=0.9514 | Steady-State Low/High: 78.4% / 21.6%
 [Pipeline] Complete. Result: 1699 valid observation rows across 27 features.
 [Scanning MSFT] Fetching data, checking earnings & updating rolling model...
-[DataLoader] Attempting to fetch 'MSFT' from Yahoo Finance (2020-01-01 to 2026-12-24)...
+[DataLoader] Attempting to fetch 'MSFT' from Yahoo Finance (2020-01-01 to 2026-12-25)...
 [DataLoader] Successfully fetched 1755 bars from Yahoo Finance.
 [DataLoader] Cached data saved to data/data_msft.rds
 [DataLoader] Loaded 1755 bars for MSFT [2020-01-02 to 2026-12-24]
@@ -105,7 +108,7 @@
 [MS-GARCH] Transition Matrix: P(1->1)=0.9286, P(2->1)=0.7391 | Steady-State Low/High: 91.2% / 8.8%
 [Pipeline] Complete. Result: 1699 valid observation rows across 27 features.
 [Scanning TSLA] Fetching data, checking earnings & updating rolling model...
-[DataLoader] Attempting to fetch 'TSLA' from Yahoo Finance (2020-01-01 to 2026-12-24)...
+[DataLoader] Attempting to fetch 'TSLA' from Yahoo Finance (2020-01-01 to 2026-12-25)...
 [DataLoader] Successfully fetched 1755 bars from Yahoo Finance.
 [DataLoader] Cached data saved to data/data_tsla.rds
 [DataLoader] Loaded 1755 bars for TSLA [2020-01-02 to 2026-12-24]
@@ -116,7 +119,7 @@
 [MS-GARCH] Transition Matrix: P(1->1)=0.8606, P(2->1)=0.7577 | Steady-State Low/High: 84.5% / 15.5%
 [Pipeline] Complete. Result: 1699 valid observation rows across 27 features.
 [Scanning META] Fetching data, checking earnings & updating rolling model...
-[DataLoader] Attempting to fetch 'META' from Yahoo Finance (2020-01-01 to 2026-12-24)...
+[DataLoader] Attempting to fetch 'META' from Yahoo Finance (2020-01-01 to 2026-12-25)...
 [DataLoader] Successfully fetched 1755 bars from Yahoo Finance.
 [DataLoader] Cached data saved to data/data_meta.rds
 [DataLoader] Loaded 1755 bars for META [2020-01-02 to 2026-12-24]
@@ -127,11 +130,11 @@
 [MS-GARCH] Transition Matrix: P(1->1)=0.9544, P(2->1)=0.8503 | Steady-State Low/High: 94.9% / 5.1%
 [Pipeline] Complete. Result: 1699 valid observation rows across 27 features.
 [Scanning IONQ] Fetching data, checking earnings & updating rolling model...
-[DataLoader] Attempting to fetch 'XLK' from Yahoo Finance (2020-01-01 to 2026-12-24)...
+[DataLoader] Attempting to fetch 'XLK' from Yahoo Finance (2020-01-01 to 2026-12-25)...
 [DataLoader] Successfully fetched 1755 bars from Yahoo Finance.
 [DataLoader] Cached data saved to data/data_xlk.rds
 [DataLoader] Loaded 1755 bars for XLK [2020-01-02 to 2026-12-24]
-[DataLoader] Attempting to fetch 'IONQ' from Yahoo Finance (2020-01-01 to 2026-12-24)...
+[DataLoader] Attempting to fetch 'IONQ' from Yahoo Finance (2020-01-01 to 2026-12-25)...
 [DataLoader] Successfully fetched 1502 bars from Yahoo Finance.
 [DataLoader] Cached data saved to data/data_ionq.rds
 [DataLoader] Loaded 1502 bars for IONQ [2021-01-04 to 2026-12-24]
@@ -142,7 +145,7 @@
 [MS-GARCH] Transition Matrix: P(1->1)=0.9493, P(2->1)=0.5638 | Steady-State Low/High: 91.8% / 8.2%
 [Pipeline] Complete. Result: 1446 valid observation rows across 27 features.
 [Scanning MU] Fetching data, checking earnings & updating rolling model...
-[DataLoader] Attempting to fetch 'MU' from Yahoo Finance (2020-01-01 to 2026-12-24)...
+[DataLoader] Attempting to fetch 'MU' from Yahoo Finance (2020-01-01 to 2026-12-25)...
 [DataLoader] Successfully fetched 1755 bars from Yahoo Finance.
 [DataLoader] Cached data saved to data/data_mu.rds
 [DataLoader] Loaded 1755 bars for MU [2020-01-02 to 2026-12-24]
@@ -160,7 +163,7 @@
 [MS-GARCH] Transition Matrix: P(1->1)=0.9813, P(2->1)=0.2437 | Steady-State Low/High: 92.9% / 7.1%
 [Pipeline] Complete. Result: 1699 valid observation rows across 27 features.
 [Scanning LITE] Fetching data, checking earnings & updating rolling model...
-[DataLoader] Attempting to fetch 'LITE' from Yahoo Finance (2020-01-01 to 2026-12-24)...
+[DataLoader] Attempting to fetch 'LITE' from Yahoo Finance (2020-01-01 to 2026-12-25)...
 [DataLoader] Successfully fetched 1755 bars from Yahoo Finance.
 [DataLoader] Cached data saved to data/data_lite.rds
 [DataLoader] Loaded 1755 bars for LITE [2020-01-02 to 2026-12-24]
@@ -171,7 +174,7 @@
 [MS-GARCH] Transition Matrix: P(1->1)=0.9393, P(2->1)=0.9998 | Steady-State Low/High: 94.3% / 5.7%
 [Pipeline] Complete. Result: 1699 valid observation rows across 27 features.
 [Scanning QLD] Fetching data, checking earnings & updating rolling model...
-[DataLoader] Attempting to fetch 'QLD' from Yahoo Finance (2020-01-01 to 2026-12-24)...
+[DataLoader] Attempting to fetch 'QLD' from Yahoo Finance (2020-01-01 to 2026-12-25)...
 [DataLoader] Successfully fetched 1755 bars from Yahoo Finance.
 [DataLoader] Cached data saved to data/data_qld.rds
 [DataLoader] Loaded 1755 bars for QLD [2020-01-02 to 2026-12-24]
@@ -182,7 +185,7 @@
 [MS-GARCH] Transition Matrix: P(1->1)=0.9718, P(2->1)=0.1132 | Steady-State Low/High: 80.1% / 19.9%
 [Pipeline] Complete. Result: 1699 valid observation rows across 27 features.
 [Scanning SOXL] Fetching data, checking earnings & updating rolling model...
-[DataLoader] Attempting to fetch 'SOXL' from Yahoo Finance (2020-01-01 to 2026-12-24)...
+[DataLoader] Attempting to fetch 'SOXL' from Yahoo Finance (2020-01-01 to 2026-12-25)...
 [DataLoader] Successfully fetched 1755 bars from Yahoo Finance.
 [DataLoader] Cached data saved to data/data_soxl.rds
 [DataLoader] Loaded 1755 bars for SOXL [2020-01-02 to 2026-12-24]
@@ -193,7 +196,7 @@
 [MS-GARCH] Transition Matrix: P(1->1)=0.9808, P(2->1)=0.1690 | Steady-State Low/High: 89.8% / 10.2%
 [Pipeline] Complete. Result: 1699 valid observation rows across 27 features.
 [Scanning STX] Fetching data, checking earnings & updating rolling model...
-[DataLoader] Attempting to fetch 'STX' from Yahoo Finance (2020-01-01 to 2026-12-24)...
+[DataLoader] Attempting to fetch 'STX' from Yahoo Finance (2020-01-01 to 2026-12-25)...
 [DataLoader] Successfully fetched 1755 bars from Yahoo Finance.
 [DataLoader] Cached data saved to data/data_stx.rds
 [DataLoader] Loaded 1755 bars for STX [2020-01-02 to 2026-12-24]
@@ -204,7 +207,7 @@
 [MS-GARCH] Transition Matrix: P(1->1)=0.9078, P(2->1)=0.9281 | Steady-State Low/High: 91.0% / 9.0%
 [Pipeline] Complete. Result: 1699 valid observation rows across 27 features.
 [Scanning WDC] Fetching data, checking earnings & updating rolling model...
-[DataLoader] Attempting to fetch 'WDC' from Yahoo Finance (2020-01-01 to 2026-12-24)...
+[DataLoader] Attempting to fetch 'WDC' from Yahoo Finance (2020-01-01 to 2026-12-25)...
 [DataLoader] Successfully fetched 1755 bars from Yahoo Finance.
 [DataLoader] Cached data saved to data/data_wdc.rds
 [DataLoader] Loaded 1755 bars for WDC [2020-01-02 to 2026-12-24]
@@ -215,7 +218,7 @@
 [MS-GARCH] Transition Matrix: P(1->1)=0.8514, P(2->1)=1.0000 | Steady-State Low/High: 87.1% / 12.9%
 [Pipeline] Complete. Result: 1699 valid observation rows across 27 features.
 [Scanning AVGO] Fetching data, checking earnings & updating rolling model...
-[DataLoader] Attempting to fetch 'AVGO' from Yahoo Finance (2020-01-01 to 2026-12-24)...
+[DataLoader] Attempting to fetch 'AVGO' from Yahoo Finance (2020-01-01 to 2026-12-25)...
 [DataLoader] Successfully fetched 1755 bars from Yahoo Finance.
 [DataLoader] Cached data saved to data/data_avgo.rds
 [DataLoader] Loaded 1755 bars for AVGO [2020-01-02 to 2026-12-24]
@@ -226,7 +229,7 @@
 [MS-GARCH] Transition Matrix: P(1->1)=0.9707, P(2->1)=0.2662 | Steady-State Low/High: 90.1% / 9.9%
 [Pipeline] Complete. Result: 1699 valid observation rows across 27 features.
 [Scanning PLTR] Fetching data, checking earnings & updating rolling model...
-[DataLoader] Attempting to fetch 'PLTR' from Yahoo Finance (2020-01-01 to 2026-12-24)...
+[DataLoader] Attempting to fetch 'PLTR' from Yahoo Finance (2020-01-01 to 2026-12-25)...
 [DataLoader] Successfully fetched 1567 bars from Yahoo Finance.
 [DataLoader] Cached data saved to data/data_pltr.rds
 [DataLoader] Loaded 1567 bars for PLTR [2020-09-30 to 2026-12-24]
@@ -237,7 +240,7 @@
 [MS-GARCH] Transition Matrix: P(1->1)=0.9165, P(2->1)=0.5973 | Steady-State Low/High: 87.7% / 12.3%
 [Pipeline] Complete. Result: 1511 valid observation rows across 27 features.
 [Scanning CRWD] Fetching data, checking earnings & updating rolling model...
-[DataLoader] Attempting to fetch 'CRWD' from Yahoo Finance (2020-01-01 to 2026-12-24)...
+[DataLoader] Attempting to fetch 'CRWD' from Yahoo Finance (2020-01-01 to 2026-12-25)...
 [DataLoader] Successfully fetched 1755 bars from Yahoo Finance.
 [DataLoader] Cached data saved to data/data_crwd.rds
 [DataLoader] Loaded 1755 bars for CRWD [2020-01-02 to 2026-12-24]
@@ -248,7 +251,7 @@
 [MS-GARCH] Transition Matrix: P(1->1)=0.9122, P(2->1)=0.3791 | Steady-State Low/High: 81.2% / 18.8%
 [Pipeline] Complete. Result: 1699 valid observation rows across 27 features.
 [Scanning PANW] Fetching data, checking earnings & updating rolling model...
-[DataLoader] Attempting to fetch 'PANW' from Yahoo Finance (2020-01-01 to 2026-12-24)...
+[DataLoader] Attempting to fetch 'PANW' from Yahoo Finance (2020-01-01 to 2026-12-25)...
 [DataLoader] Successfully fetched 1755 bars from Yahoo Finance.
 [DataLoader] Cached data saved to data/data_panw.rds
 [DataLoader] Loaded 1755 bars for PANW [2020-01-02 to 2026-12-24]
@@ -259,7 +262,7 @@
 [MS-GARCH] Transition Matrix: P(1->1)=0.9300, P(2->1)=0.3547 | Steady-State Low/High: 83.5% / 16.5%
 [Pipeline] Complete. Result: 1699 valid observation rows across 27 features.
 [Scanning ANET] Fetching data, checking earnings & updating rolling model...
-[DataLoader] Attempting to fetch 'ANET' from Yahoo Finance (2020-01-01 to 2026-12-24)...
+[DataLoader] Attempting to fetch 'ANET' from Yahoo Finance (2020-01-01 to 2026-12-25)...
 [DataLoader] Successfully fetched 1755 bars from Yahoo Finance.
 [DataLoader] Cached data saved to data/data_anet.rds
 [DataLoader] Loaded 1755 bars for ANET [2020-01-02 to 2026-12-24]
@@ -270,11 +273,11 @@
 [MS-GARCH] Transition Matrix: P(1->1)=0.9376, P(2->1)=0.6601 | Steady-State Low/High: 91.4% / 8.6%
 [Pipeline] Complete. Result: 1699 valid observation rows across 27 features.
 [Scanning VST] Fetching data, checking earnings & updating rolling model...
-[DataLoader] Attempting to fetch 'XLI' from Yahoo Finance (2020-01-01 to 2026-12-24)...
+[DataLoader] Attempting to fetch 'XLI' from Yahoo Finance (2020-01-01 to 2026-12-25)...
 [DataLoader] Successfully fetched 1755 bars from Yahoo Finance.
 [DataLoader] Cached data saved to data/data_xli.rds
 [DataLoader] Loaded 1755 bars for XLI [2020-01-02 to 2026-12-24]
-[DataLoader] Attempting to fetch 'VST' from Yahoo Finance (2020-01-01 to 2026-12-24)...
+[DataLoader] Attempting to fetch 'VST' from Yahoo Finance (2020-01-01 to 2026-12-25)...
 [DataLoader] Successfully fetched 1755 bars from Yahoo Finance.
 [DataLoader] Cached data saved to data/data_vst.rds
 [DataLoader] Loaded 1755 bars for VST [2020-01-02 to 2026-12-24]
@@ -285,7 +288,7 @@
 [MS-GARCH] Transition Matrix: P(1->1)=0.9707, P(2->1)=0.6349 | Steady-State Low/High: 95.6% / 4.4%
 [Pipeline] Complete. Result: 1699 valid observation rows across 27 features.
 [Scanning CEG] Fetching data, checking earnings & updating rolling model...
-[DataLoader] Attempting to fetch 'CEG' from Yahoo Finance (2020-01-01 to 2026-12-24)...
+[DataLoader] Attempting to fetch 'CEG' from Yahoo Finance (2020-01-01 to 2026-12-25)...
 [DataLoader] Successfully fetched 1239 bars from Yahoo Finance.
 [DataLoader] Cached data saved to data/data_ceg.rds
 [DataLoader] Loaded 1239 bars for CEG [2022-01-19 to 2026-12-24]
@@ -296,7 +299,7 @@
 [MS-GARCH] Transition Matrix: P(1->1)=0.9167, P(2->1)=0.8306 | Steady-State Low/High: 90.9% / 9.1%
 [Pipeline] Complete. Result: 1183 valid observation rows across 27 features.
 [Scanning GEV] Fetching data, checking earnings & updating rolling model...
-[DataLoader] Attempting to fetch 'GEV' from Yahoo Finance (2020-01-01 to 2026-12-24)...
+[DataLoader] Attempting to fetch 'GEV' from Yahoo Finance (2020-01-01 to 2026-12-25)...
 [DataLoader] Successfully fetched 690 bars from Yahoo Finance.
 [DataLoader] Cached data saved to data/data_gev.rds
 [DataLoader] Loaded 690 bars for GEV [2024-03-27 to 2026-12-24]
@@ -307,7 +310,7 @@
 [MS-GARCH] Transition Matrix: P(1->1)=0.8467, P(2->1)=0.6977 | Steady-State Low/High: 82.0% / 18.0%
 [Pipeline] Complete. Result: 634 valid observation rows across 27 features.
 [Scanning VRT] Fetching data, checking earnings & updating rolling model...
-[DataLoader] Attempting to fetch 'VRT' from Yahoo Finance (2020-01-01 to 2026-12-24)...
+[DataLoader] Attempting to fetch 'VRT' from Yahoo Finance (2020-01-01 to 2026-12-25)...
 [DataLoader] Successfully fetched 1755 bars from Yahoo Finance.
 [DataLoader] Cached data saved to data/data_vrt.rds
 [DataLoader] Loaded 1755 bars for VRT [2020-01-02 to 2026-12-24]
@@ -318,7 +321,7 @@
 [MS-GARCH] Transition Matrix: P(1->1)=0.9809, P(2->1)=0.5319 | Steady-State Low/High: 96.5% / 3.5%
 [Pipeline] Complete. Result: 1699 valid observation rows across 27 features.
 [Scanning CRDO] Fetching data, checking earnings & updating rolling model...
-[DataLoader] Attempting to fetch 'CRDO' from Yahoo Finance (2020-01-01 to 2026-12-24)...
+[DataLoader] Attempting to fetch 'CRDO' from Yahoo Finance (2020-01-01 to 2026-12-25)...
 [DataLoader] Successfully fetched 1233 bars from Yahoo Finance.
 [DataLoader] Cached data saved to data/data_crdo.rds
 [DataLoader] Loaded 1233 bars for CRDO [2022-01-27 to 2026-12-24]
@@ -335,7 +338,7 @@
 ========================================================================================
  Rank Symbol                   Sector   Price  P_Up Score Signal RS_SPY ATR_Ext
     1    STX           Semiconductors $601.03 62.4% 0.000   HOLD +24.0%   +0.3x
-    2   SNDK           Semiconductors  $87.32 60.8% 0.000   HOLD  +9.8%   -0.5x
+    2   SNDK           Semiconductors  $87.46 61.0% 0.000   HOLD +15.5%   -0.1x
     3     MU           Semiconductors $760.19 59.6% 0.000   HOLD +23.2%   -0.8x
     4    VRT             General_Tech $185.55 58.0% 0.000   HOLD  +3.7%   +0.3x
     5    VST         Power_Industrial $148.74 57.2% 0.000   HOLD +19.3%   +0.7x
@@ -346,48 +349,48 @@
    10   ANET Cybersecurity_Networking $234.54 54.8% 0.000   HOLD +39.7%   +0.7x
    11   SOXL           Semiconductors  $38.77 54.6% 0.000   HOLD +17.8%   +0.1x
    12   CRWD      Enterprise_Software $259.64 54.6% 0.000   HOLD +20.8%   +0.6x
-   13   LITE Cybersecurity_Networking $632.33 53.9% 0.000   HOLD +29.4%   -0.6x
+   13   LITE Cybersecurity_Networking $632.33 54.0% 0.000   HOLD +29.4%   -0.6x
    14   NVDA           Semiconductors $141.83 53.0% 0.000   HOLD  -8.3%   +1.4x
-   15   PLTR      Enterprise_Software $208.16 51.5% 0.000   HOLD +24.0%   +0.5x
+   15   PLTR      Enterprise_Software $208.16 51.4% 0.000   HOLD +24.0%   +0.5x
    16    CEG         Power_Industrial $280.65 51.0% 0.000   HOLD +16.0%   +0.8x
    17    WDC           Semiconductors $359.77 49.9% 0.000   HOLD +28.8%   +0.0x
    18    QLD                Index_ETF  $77.81 49.2% 0.000   HOLD +10.9%   +1.1x
    19   TSLA             MegaCap_Tech $393.52 49.1% 0.000   HOLD  +0.2%   +1.4x
    20    SMH           Semiconductors $448.65 48.0% 0.000   HOLD  +2.9%   +0.2x
-   21   META             MegaCap_Tech $736.89 46.8% 0.000   HOLD +17.5%   +0.4x
+   21   META             MegaCap_Tech $736.89 46.9% 0.000   HOLD +17.5%   +0.4x
    22   IONQ    Hardware_EmergingTech  $31.02 46.6% 0.000   HOLD +28.5%   -0.9x
    23   MSFT             MegaCap_Tech $466.63 42.2% 0.000   HOLD  -8.0%   +2.0x
    24   CRDO             General_Tech  $94.15 41.9% 0.000   CASH -15.1%   +0.5x
    25    GEV         Power_Industrial $813.74 40.0% 0.000   CASH +10.5%   +0.8x
         Weekly         Earnings               Filter_Note GARCH_Vol P_HighVol
-  -0.1% [BEAR] 2027-01-26 (33d) BaseRateOnly (0/27 coefs)     76.1%      7.2%
-  -7.5% [BEAR] 2027-02-10 (48d) BaseRateOnly (0/27 coefs)    112.1%     58.5%
-  -1.1% [BEAR] 2027-03-24 (90d) BaseRateOnly (0/27 coefs)     83.8%     10.7%
-  -1.4% [BEAR] 2027-02-10 (48d) BaseRateOnly (0/27 coefs)     78.6%      0.9%
-  +0.4% [BULL] 2027-02-25 (63d)          Below 60% Cutoff     51.4%      1.1%
-  +3.7% [BULL] 2027-02-16 (54d) BaseRateOnly (0/27 coefs)     47.3%      4.8%
-  -0.8% [BEAR] 2027-02-02 (40d) BaseRateOnly (0/27 coefs)     77.3%     17.3%
-  +2.1% [BULL] 2027-03-03 (69d)          Below 60% Cutoff     51.4%      3.2%
-  -0.2% [BEAR] 2027-01-28 (35d) BaseRateOnly (0/27 coefs)     24.1%     12.3%
-  +2.7% [BULL] 2027-02-09 (47d) BaseRateOnly (0/27 coefs)     57.8%      3.9%
+  -0.1% [BEAR] 2027-01-26 (32d) BaseRateOnly (0/27 coefs)     76.1%      7.2%
+  -7.5% [BEAR] 2027-02-10 (47d) BaseRateOnly (0/27 coefs)    104.8%     34.3%
+  -1.1% [BEAR] 2027-03-24 (89d) BaseRateOnly (0/27 coefs)     83.8%     10.7%
+  -1.4% [BEAR] 2027-02-10 (47d) BaseRateOnly (0/27 coefs)     78.6%      0.9%
+  +0.4% [BULL] 2027-02-25 (62d)          Below 60% Cutoff     51.4%      1.1%
+  +3.7% [BULL] 2027-02-16 (53d) BaseRateOnly (0/27 coefs)     47.3%      4.8%
+  -0.8% [BEAR] 2027-02-02 (39d) BaseRateOnly (0/27 coefs)     77.3%     17.3%
+  +2.1% [BULL] 2027-03-03 (68d)          Below 60% Cutoff     51.4%      3.2%
+  -0.2% [BEAR] 2027-01-28 (34d) BaseRateOnly (0/27 coefs)     24.1%     12.3%
+  +2.7% [BULL] 2027-02-09 (46d) BaseRateOnly (0/27 coefs)     57.8%      3.9%
  -11.6% [BEAR]         None/ETF BaseRateOnly (0/27 coefs)    184.1%      5.0%
-  +0.5% [BULL] 2027-03-02 (68d) BaseRateOnly (0/27 coefs)     55.8%      7.7%
-  -1.9% [BEAR] 2027-02-02 (40d)          Below 65% Cutoff     86.5%      3.9%
-  -6.0% [BEAR] 2027-02-24 (62d) BaseRateOnly (0/27 coefs)     70.4%     89.0%
-  +1.2% [BULL] 2027-02-01 (39d)          Below 60% Cutoff     60.2%      3.3%
-  +0.2% [BULL] 2027-02-24 (62d) BaseRateOnly (0/27 coefs)     51.7%      3.6%
-  +0.7% [BULL] 2027-01-28 (35d)          Below 65% Cutoff     74.0%      9.7%
+  +0.5% [BULL] 2027-03-02 (67d) BaseRateOnly (0/27 coefs)     55.8%      7.7%
+  -1.9% [BEAR] 2027-02-02 (39d)          Below 65% Cutoff     86.5%      3.9%
+  -6.0% [BEAR] 2027-02-24 (61d) BaseRateOnly (0/27 coefs)     70.4%     89.0%
+  +1.2% [BULL] 2027-02-01 (38d)          Below 60% Cutoff     60.2%      3.3%
+  +0.2% [BULL] 2027-02-24 (61d) BaseRateOnly (0/27 coefs)     51.7%      3.6%
+  +0.7% [BULL] 2027-01-28 (34d)          Below 65% Cutoff     74.0%      9.7%
   -1.2% [BEAR]         None/ETF BaseRateOnly (0/27 coefs)     58.0%     11.0%
-  +0.3% [BULL] 2027-01-27 (34d)          Below 65% Cutoff     57.6%      7.4%
+  +0.3% [BULL] 2027-01-27 (33d)          Below 65% Cutoff     57.6%      7.4%
   -1.8% [BEAR]         None/ETF          Below 65% Cutoff     57.5%      3.5%
-  +1.6% [BULL] 2027-01-27 (34d)          Below 60% Cutoff     42.0%      1.4%
-  +0.7% [BULL] 2027-02-24 (62d) BaseRateOnly (0/27 coefs)    113.8%      4.3%
-  -2.2% [BEAR] 2027-01-27 (34d)          Below 65% Cutoff     31.3%      4.9%
-  -6.8% [BEAR] 2027-03-03 (69d)             Bearish Model    105.2%      0.8%
-  -0.6% [BEAR] 2027-01-27 (34d)             Bearish Model     52.5%      7.5%
+  +1.6% [BULL] 2027-01-27 (33d)          Below 60% Cutoff     42.0%      1.4%
+  +0.7% [BULL] 2027-02-24 (61d) BaseRateOnly (0/27 coefs)    113.8%      4.3%
+  -2.2% [BEAR] 2027-01-27 (33d)          Below 65% Cutoff     31.3%      4.9%
+  -6.8% [BEAR] 2027-03-03 (68d)             Bearish Model    105.2%      0.8%
+  -0.6% [BEAR] 2027-01-27 (33d)             Bearish Model     52.5%      7.5%
         Stop_Loss      Take_Profit
   $543.43 (-9.6%) $687.43 (+14.4%)
-  $74.98 (-14.1%) $105.81 (+21.2%)
+  $75.91 (-13.2%) $104.79 (+19.8%)
  $679.90 (-10.6%) $880.62 (+15.8%)
   $167.17 (-9.9%) $213.12 (+14.9%)
   $139.11 (-6.5%)  $163.18 (+9.7%)
@@ -431,9 +434,11 @@
  PORTFOLIO HEAT (RISK):  $0.00 of $658.40 max allowed (0.00% of equity, Cap: 8.0%)
 
 ========================================================================================
-              RECOMMENDED ORDERS FOR EMPTY CASH SLOTS (2 AVAILABLE)
+              FRIDAY 15:30 EVALUATION: CONDITIONAL WEEKEND HOLD REVIEW        
 ========================================================================================
- No unowned symbols currently meet all BUY criteria (P(Up) >= 65.0% [Hybrid RS Leader: 60.0%], Weekly Bullish, RS Leader, Sector Cap).
+ Portfolio is 100% in cash. No open weekend exposure.
+
+ -> NEXT WEEKLY BUYS: Fresh opportunities will be scanned and executed MONDAY at 14:00 EDT.
 ----------------------------------------------------------------------------------------
        CORE-SATELLITE CASH ALLOCATION & DEFENSIVE ASSET DEPLOYMENT
 ----------------------------------------------------------------------------------------
@@ -445,7 +450,7 @@
                          Eliminates volatility decay and inverse whipsaws while earning risk-free yield.
 ----------------------------------------------------------------------------------------
 
-[AlertSystem] Notice: Notification channels not configured for '🛡️ Defensive Cash / Hedge Deployment'.
+[AlertSystem] Notice: Notification channels not configured for '🛡️ Friday Defensive Cash / Hedge Deployment'.
   (To enable alerts, set EMAIL (SMTP_SERVER, ALERT_EMAIL_TO), SIGNAL, DISCORD, or TELEGRAM in .env)
 ========================================================================================
 
