@@ -171,12 +171,14 @@ The repository provides pre-built, production-tested symbol universes:
 │   └── scorecard_*.csv                    # Detailed empirical scorecard exports
 ├── core_satellite_signal.R                # Flagship Core-Satellite Macro & Momentum Engine
 ├── auto_trade_coresat_schwab.sh           # Turnkey automated daily pipeline for Core-Satellite (Schwab)
+├── auto_trade_coresat_ibkr.sh             # Turnkey automated daily pipeline for Core-Satellite (IBKR)
 ├── daily_signal.R                         # Tactical ML swing scanner & order ticket generator
 ├── auto_trade_schwab.sh                   # Turnkey automated daily pipeline for Tactical Swing (Schwab)
 ├── auto_trade_ibkr.sh                     # Automated pipeline for Interactive Brokers
 ├── auto_trade_robinhood.sh                # Automated pipeline for Robinhood
 ├── execute_broker.py                      # Multi-broker Python execution bridge (REST OAuth2)
 ├── schwab_bridge.py                       # Dedicated Charles Schwab Trader API client & quotes engine
+├── ibkr_bridge.py                         # Dedicated IBKR TWS/Gateway bridge & quotes engine (Core-Satellite)
 ├── execute_ibkr.py                        # Dedicated IBKR Pro OCA bracket order bridge
 ├── execute_robinhood.py                   # Dedicated Robinhood order bridge
 ├── portfolio_coresat.json                 # Persistent Core-Satellite portfolio state & holdings
@@ -241,6 +243,18 @@ Follow the terminal prompt to authenticate via your web browser. Refresh tokens 
 #### Live Automated Execution (Reconciles Schwab & Submits Orders)
 ```bash
 ./auto_trade_coresat_schwab.sh --dry_run=false
+```
+
+#### Interactive Brokers (IBKR TWS / IB Gateway) Core-Satellite Execution
+```bash
+# 1. Preview / Dry Run (no live orders sent)
+./auto_trade_coresat_ibkr.sh --dry_run=true
+
+# 2. Paper trading (TWS port 7497 / IB Gateway port 4002)
+./auto_trade_coresat_ibkr.sh --dry_run=false --port=7497
+
+# 3. Live IBKR Pro account (TWS port 7496 / IB Gateway port 4001)
+./auto_trade_coresat_ibkr.sh --dry_run=false --port=7496
 ```
 
 #### Standalone CLI Execution with Custom Flags

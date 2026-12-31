@@ -20,6 +20,8 @@ logs/launchd_*.log
 schwab_token.json
 schwab_state.json
 schwab_quotes.json
+ibkr_state.json
+ibkr_quotes.json
 orders.json
 robinhood_positions.json
 

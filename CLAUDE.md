@@ -7,7 +7,8 @@ passes the evaluation rules below.
 ## What is live
 
 - **Live engine:** `core_satellite_signal.R` ("Option D"), launched by `auto_trade_coresat_schwab.sh`
-  through `schwab_bridge.py`. The README's ML swing engine (`daily_signal.R`, `R/01`–`R/09`) is
+  through `schwab_bridge.py` (or for Interactive Brokers, `auto_trade_coresat_ibkr.sh` through
+  `ibkr_bridge.py`). The README's ML swing engine (`daily_signal.R`, `R/01`–`R/09`) is
   NOT what trades.
 - **Rules:** top 5 by dual-lookback RS vs QQQ (50% 126d + 50% 63d), blended 70/30 with
   frog-in-the-pan (`USE_FIP`); retention buffer rank 8; −25% disaster stop with immediate
@@ -78,11 +79,12 @@ Rscript tests/test_option_d_features.R     # unit + engine parity + smoke (must 
 Rscript tests/smoke_core_satellite_signal.R  # offline end-to-end run of the live script
 Rscript tests/run_tests.R                  # legacy suite
 ./auto_trade_coresat_schwab.sh --dry_run=true   # never run with --dry_run=false from an agent
+./auto_trade_coresat_ibkr.sh --dry_run=true     # IBKR paper/live pipeline; never run --dry_run=false from an agent
 ```
 
 ## Working conventions
 
-- Never place, modify or cancel live orders, and never run the Schwab pipeline with
+- Never place, modify or cancel live orders, and never run the Schwab or IBKR pipelines with
   `--dry_run=false`.
 - New features go behind a flag that defaults to off, with an engine implementation, a test,
   and a PIT run before the default changes.
